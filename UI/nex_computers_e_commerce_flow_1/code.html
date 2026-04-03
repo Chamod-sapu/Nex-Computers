@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Nex Computers | High-Performance IT Solutions</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface": "#0c1324",
+                        "on-error-container": "#ffdad6",
+                        "tertiary-container": "#ff5545",
+                        "surface-variant": "#2e3447",
+                        "on-primary-fixed": "#001a42",
+                        "primary-fixed": "#d8e2ff",
+                        "on-surface": "#dce1fb",
+                        "primary-fixed-dim": "#adc6ff",
+                        "on-primary": "#002e6a",
+                        "surface-container-lowest": "#070d1f",
+                        "surface-container-high": "#23293c",
+                        "on-secondary-fixed-variant": "#38466a",
+                        "inverse-on-surface": "#2a3043",
+                        "on-tertiary-container": "#5c0002",
+                        "surface-bright": "#33394c",
+                        "on-secondary-container": "#a6b4de",
+                        "on-tertiary-fixed": "#410001",
+                        "primary-container": "#4d8eff",
+                        "tertiary": "#ffb4a9",
+                        "error": "#ffb4ab",
+                        "on-secondary-fixed": "#0a1a3c",
+                        "surface-container-low": "#151b2d",
+                        "surface-container-highest": "#2e3447",
+                        "outline": "#8c909f",
+                        "on-surface-variant": "#c2c6d6",
+                        "on-tertiary-fixed-variant": "#930005",
+                        "outline-variant": "#424754",
+                        "primary": "#adc6ff",
+                        "on-secondary": "#212f52",
+                        "on-background": "#dce1fb",
+                        "on-error": "#690005",
+                        "secondary": "#b7c6f1",
+                        "inverse-surface": "#dce1fb",
+                        "on-primary-fixed-variant": "#004395",
+                        "on-primary-container": "#00285d",
+                        "tertiary-fixed": "#ffdad5",
+                        "tertiary-fixed-dim": "#ffb4a9",
+                        "surface-tint": "#adc6ff",
+                        "error-container": "#93000a",
+                        "secondary-container": "#38466a",
+                        "inverse-primary": "#005ac2",
+                        "surface-container": "#191f31",
+                        "secondary-fixed": "#dae2ff",
+                        "background": "#0c1324",
+                        "surface-dim": "#0c1324",
+                        "on-tertiary": "#690002",
+                        "secondary-fixed-dim": "#b7c6f1"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Space Grotesk"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            }
+        }
+    </script>
+<style>
+        @layer base {
+            body { @apply bg-surface text-on-surface font-body; }
+            .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        }
+        .kinetic-glow { box-shadow: 0 0 15px 2px rgba(173, 198, 255, 0.3); }
+        .glass-panel { @apply bg-surface-container-highest/60 backdrop-blur-xl; }
+        .text-glow { text-shadow: 0 0 10px rgba(173, 198, 255, 0.5); }
+        .monolith-gradient { background: linear-gradient(135deg, #adc6ff 0%, #4d8eff 100%); }
+        .animate-marquee { display: flex; width: max-content; animation: marquee 30s linear infinite; }
+        @keyframes marquee { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+    </style>
+</head>
+<body class="overflow-x-hidden selection:bg-primary/30 selection:text-primary">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-slate-900/60 backdrop-blur-xl shadow-[0_0_15px_rgba(173,198,255,0.15)] flex justify-between items-center px-8 py-4 max-w-full">
+<div class="flex items-center gap-8">
+<a class="text-2xl font-bold tracking-widest text-blue-200 font-headline uppercase" href="#">Nex Computers</a>
+<div class="hidden md:flex gap-6">
+<a class="text-blue-200 relative after:content-[''] after:absolute after:-bottom-1 after:left-1/2 after:-translate-x-1/2 after:w-1 after:h-1 after:bg-blue-400 after:rounded-full after:shadow-[0_0_8px_#adc6ff] font-headline tracking-tight uppercase" href="#">Laptops</a>
+<a class="text-slate-400 hover:text-blue-100 transition-colors font-headline tracking-tight uppercase" href="#">Components</a>
+<a class="text-slate-400 hover:text-blue-100 transition-colors font-headline tracking-tight uppercase" href="#">Network &amp; CCTV</a>
+<a class="text-slate-400 hover:text-blue-100 transition-colors font-headline tracking-tight uppercase" href="#">Accessories</a>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<div class="hidden lg:flex items-center bg-surface-container-low px-4 py-1.5 rounded-full outline-variant/15 border border-outline-variant/15">
+<span class="material-symbols-outlined text-on-surface-variant text-sm" data-icon="search">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-sm text-on-surface placeholder:text-on-surface-variant/50 w-48" placeholder="Search components..." type="text"/>
+</div>
+<div class="flex items-center gap-4 text-blue-200">
+<span class="material-symbols-outlined hover:text-white cursor-pointer" data-icon="favorite">favorite</span>
+<div class="relative cursor-pointer group">
+<span class="material-symbols-outlined hover:text-white" data-icon="account_circle">account_circle</span>
+</div>
+<div class="flex items-center gap-2 bg-primary/10 px-4 py-2 rounded-full border border-primary/20 hover:bg-primary/20 transition-all">
+<span class="material-symbols-outlined text-xl" data-icon="shopping_cart">shopping_cart</span>
+<span class="font-headline font-bold text-sm">Cart</span>
+</div>
+</div>
+</div>
+</nav>
+<main class="relative">
+<!-- Hero Section -->
+<section class="relative min-h-screen flex items-center justify-center overflow-hidden pt-20">
+<div class="absolute inset-0 z-0 bg-surface">
+<img class="w-full h-full object-cover opacity-40 mix-blend-screen" data-alt="Futuristic dark 3D environment with glowing blue floating geometric icosahedrons and deep atmospheric lighting in a high-tech lab setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBBrsnLgSozB8qyNfJ3xe2k72WqS0h8TAYRbnL-TGApugH5zJ_m5rWpG-3LLiyUKPTszXF4e3TWEdKxsgTpfDjb7BePxsGzFwVVKetrE35WwD0nFYQASXpJjAMwV7r2Hffk4g9_sPQ3-GkLaSvFXbEox4Zm4dd0gN01_3NbhfBdr8SHXX2pdDPG5_xxqfbAByPZkNvbeksFLAusPTSMEEHfFUUj9Cv9JGkNStf6h8mNOS24dKVEb5FnP6b3wG_J8h-pIBV8MB-CSoI1"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-surface-container-lowest/80"></div>
+<div class="absolute inset-0 bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-primary/10 via-transparent to-transparent"></div>
+</div>
+<div class="relative z-10 text-center px-4 max-w-5xl">
+<h1 class="font-headline text-6xl md:text-9xl font-bold tracking-tighter leading-none mb-4">
+                    NEX <span class="text-primary text-glow animate-pulse">COMPUTERS</span>
+</h1>
+<p class="font-headline text-xl md:text-2xl tracking-[0.3em] uppercase text-on-surface-variant mb-12">
+                    Kurunegala's Premier IT Solutions
+                </p>
+<div class="flex flex-col md:flex-row gap-6 justify-center items-center">
+<button class="monolith-gradient px-12 py-4 text-on-primary font-headline font-bold uppercase tracking-widest kinetic-glow hover:scale-105 transition-transform duration-300">
+                        Shop Now
+                    </button>
+<button class="px-12 py-4 border border-outline-variant/50 hover:border-primary text-primary font-headline font-bold uppercase tracking-widest backdrop-blur-sm transition-all">
+                        Our Services
+                    </button>
+</div>
+</div>
+<!-- Bottom Stats Bar -->
+<div class="absolute bottom-0 w-full glass-panel border-t border-outline-variant/10 py-6">
+<div class="max-w-7xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-8 px-8">
+<div class="flex items-center gap-4 justify-center md:justify-start">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="inventory_2">inventory_2</span>
+<div>
+<div class="text-2xl font-bold font-headline">500+</div>
+<div class="text-xs uppercase tracking-tighter text-on-surface-variant">Products</div>
+</div>
+</div>
+<div class="flex items-center gap-4 justify-center md:justify-start">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="group">group</span>
+<div>
+<div class="text-2xl font-bold font-headline">10,000+</div>
+<div class="text-xs uppercase tracking-tighter text-on-surface-variant">Customers</div>
+</div>
+</div>
+<div class="flex items-center gap-4 justify-center md:justify-start">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="verified">verified</span>
+<div>
+<div class="text-2xl font-bold font-headline">30+</div>
+<div class="text-xs uppercase tracking-tighter text-on-surface-variant">Top Brands</div>
+</div>
+</div>
+<div class="flex items-center gap-4 justify-center md:justify-start">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<div>
+<div class="text-2xl font-bold font-headline">5★</div>
+<div class="text-xs uppercase tracking-tighter text-on-surface-variant">Service Rate</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Category Grid Section -->
+<section class="py-24 px-8 bg-surface-container-lowest">
+<div class="max-w-7xl mx-auto">
+<div class="flex justify-between items-end mb-16">
+<div>
+<h2 class="font-headline text-4xl font-bold mb-2 uppercase tracking-tight">Core Categories</h2>
+<div class="h-1 w-24 monolith-gradient"></div>
+</div>
+<p class="text-on-surface-variant max-w-xs text-right hidden md:block">Explore our curated selection of high-performance computing hardware and enterprise solutions.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-1">
+<!-- Category Item -->
+<a class="group relative overflow-hidden h-80 bg-surface-container-low border border-outline-variant/10 hover:border-primary/40 transition-all duration-500" href="#">
+<img class="absolute inset-0 w-full h-full object-cover opacity-50 group-hover:scale-110 group-hover:opacity-70 transition-all duration-700" data-alt="Ultra-thin sleek premium gaming laptop with RGB lighting in a dark professional setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAriqTEka0FxkbgroAyAyPtIHxH_zWONo0fnfpd2Z8NSDpraXLYmDWzRiP7Or6GKdsDjAnMovNgRwZ66Z-iaTYCdQfinStPXXz2rKx8kv8GUL4ur6AUbFQIJFdFVq9EC8nMM9pjUTyzeX3FYUOL4JGeSwGFm7o8RCXg7cy8noMHWxvj2U1ZDnRxcfs5o4_d27BtznX7eUx3cmUd4lRJi3eQ0XBpwvxIzrDK23NajUAxQO09zaDqjmVnZPQAoDfXBBJcUIk2zf1W0C4D"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-transparent"></div>
+<div class="absolute bottom-6 left-6">
+<h3 class="font-headline text-2xl font-bold uppercase tracking-wide group-hover:text-primary transition-colors">Laptops</h3>
+<p class="text-sm text-on-surface-variant">Workstations &amp; Gaming</p>
+</div>
+<div class="absolute top-6 right-6 opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-primary" data-icon="north_east">north_east</span>
+</div>
+</a>
+<!-- Repeat for 9 items with varying themes -->
+<a class="group relative overflow-hidden h-80 bg-surface-container-low border border-outline-variant/10 hover:border-primary/40 transition-all duration-500" href="#">
+<img class="absolute inset-0 w-full h-full object-cover opacity-50 group-hover:scale-110 group-hover:opacity-70 transition-all duration-700" data-alt="Powerful desktop PC tower with internal liquid cooling and glowing LED components" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDmUPVCFoC-tD7gwZTqRJ3_DWFifTGk488tFqBC36gphaXRq2k8o33rGl2Q3VQqmItLG1rMh7X6gOaKp3KzxVWVStFvcKqH7_qJDxzm2r8deY4PdU78ywbZYETa16WVLE4c49yMsEvS2sXEVWFFZ6CgL3oNM_tEa3GGPN9-Ub1gbAv9HAmbgYJk9WdQlbQ_8E6-UE2Vgt-UWA-0YpLmxspfcAiUojNhj3N9-dG4ixiJpiidtfSoXGyTqM3C_hsWjtvBC6ypDeLECb9V"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-transparent"></div>
+<div class="absolute bottom-6 left-6">
+<h3 class="font-headline text-2xl font-bold uppercase tracking-wide group-hover:text-primary transition-colors">Desktop PC</h3>
+<p class="text-sm text-on-surface-variant">Custom Built Power</p>
+</div>
+</a>
+<a class="group relative overflow-hidden h-80 bg-surface-container-low border border-outline-variant/10 hover:border-primary/40 transition-all duration-500" href="#">
+<img class="absolute inset-0 w-full h-full object-cover opacity-50 group-hover:scale-110 group-hover:opacity-70 transition-all duration-700" data-alt="High-end computer motherboard with exposed heat sinks and copper circuitry close-up" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDrjITueLglcegsCkQHnpcbY487dCg57rLcSiExLsD9xup-MOXVVK4KbkaBj63lf9p0_HhFfpMg-yXPcI6TmqtWDVdO7mYPxEQXcnoBgRFPZF9HgBPdEGnoM3hw0UHVUOiWP3R5OSP_68PAcfeL81XxfcQ57KFcEm11A7HChdepwCmOLHSaYqXD4-57LNsEEqkBsRWW5aeZcx9b5RVpncWBGIAMOdnzsU5yKT2smnBNoAJxUIN_RB5ZV1s7_R5OSxAz1vj8tjZNlsRb"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-transparent"></div>
+<div class="absolute bottom-6 left-6">
+<h3 class="font-headline text-2xl font-bold uppercase tracking-wide group-hover:text-primary transition-colors">Components</h3>
+<p class="text-sm text-on-surface-variant">GPU, CPU &amp; Memory</p>
+</div>
+</a>
+<a class="group relative overflow-hidden h-80 bg-surface-container-low border border-outline-variant/10 hover:border-primary/40 transition-all duration-500" href="#">
+<img class="absolute inset-0 w-full h-full object-cover opacity-50 group-hover:scale-110 group-hover:opacity-70 transition-all duration-700" data-alt="High-end mechanical keyboard and gaming mouse with neon backlighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCBUUG3_fsCIlsJ-tUMC1QRkjLtK2XF4r0I_KziH7gxDUlNc5YDX5W5Y8_278e_XHwqyI304L34enr74QGSCltKN-J0gwloxCQZ51cDoBuObMZl1Med7FjSjtNM087R6GFxe-64zYvOlXK5oYN5GrrQ_LQzUTndAgySNoxkkQFWeH7ID61ivTkxHyOKCDHeVDufbsmaNbi1evu45WUyY3OPzLMwfLJGCvZiYIN6dD09u0RzLp3w4sK9X7TvpizSjgDVmUaSAy9aL7zE"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-transparent"></div>
+<div class="absolute bottom-6 left-6">
+<h3 class="font-headline text-2xl font-bold uppercase tracking-wide group-hover:text-primary transition-colors">Accessories</h3>
+<p class="text-sm text-on-surface-variant">Peripherals &amp; Gear</p>
+</div>
+</a>
+<a class="group relative overflow-hidden h-80 bg-surface-container-low border border-outline-variant/10 hover:border-primary/40 transition-all duration-500" href="#">
+<img class="absolute inset-0 w-full h-full object-cover opacity-50 group-hover:scale-110 group-hover:opacity-70 transition-all duration-700" data-alt="Close up of a modern sleek smartphone display with vibrant screen colors" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBD8QaO1r1oyuRwNd6KCPzEEdByOmCXXhe3jgVzipS3FmbcuiG40MCY3ma5tKsx3-8rHs0Nn9K8Ls2Mj4V4F5ixW7vWtc5y-fd12s3DgGyhBNtC7j7cVX4dkymD3vU4keE2phP8ozERVmUCvGw1SQzjFO-o4ysrMRhI5WOEIjFQsXPBW-Gcj7iIEeCE4LiDrG-X-em3P8bDbcYANQdMehFR8qwY9i6t_lsdE3jnZiQA61l_2bjq7CZT2rVfJsgdYTAnqnso-TbziVSa"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-transparent"></div>
+<div class="absolute bottom-6 left-6">
+<h3 class="font-headline text-2xl font-bold uppercase tracking-wide group-hover:text-primary transition-colors">Mobile</h3>
+<p class="text-sm text-on-surface-variant">Next-gen Devices</p>
+</div>
+</a>
+<a class="group relative overflow-hidden h-80 bg-surface-container-low border border-outline-variant/10 hover:border-primary/40 transition-all duration-500" href="#">
+<img class="absolute inset-0 w-full h-full object-cover opacity-50 group-hover:scale-110 group-hover:opacity-70 transition-all duration-700" data-alt="Cybersecurity code visualization with green matrix digital patterns on black background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC_3ajbLOytNXkRUnp3hxuxp-gdwc8OR7LXE67EmrrqvGCSR8Y8QdPPXhwmpQ1KhAKEOz5Btg_sujXubHu8IoieZ0l-ab9J0fEZP0Fv9YleePe3_GShFILhRhukD4Ru9ay2dcHnVAs0A9u_DdTdsHx7St8wVLRCgwOwVyTbMblAzUz_XulPboSzV7z9bJg2nZb40uRu2EP8wuF5gnm04b86FkCh8EtMrdpnId9De3hr0-UGBeTbWBgk067NjRT5CiarB1mKimX1yd-X"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-transparent"></div>
+<div class="absolute bottom-6 left-6">
+<h3 class="font-headline text-2xl font-bold uppercase tracking-wide group-hover:text-primary transition-colors">Software</h3>
+<p class="text-sm text-on-surface-variant">OS &amp; Productivity</p>
+</div>
+</a>
+<a class="group relative overflow-hidden h-80 bg-surface-container-low border border-outline-variant/10 hover:border-primary/40 transition-all duration-500" href="#">
+<img class="absolute inset-0 w-full h-full object-cover opacity-50 group-hover:scale-110 group-hover:opacity-70 transition-all duration-700" data-alt="Modern point of sale terminal in a retail shop environment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAUklHetbglz85xVWWGByJ9XbCA0A5WEfQNFOqAPDPe5tcLljVel3dA-RjHiTBIvAAUujiJu0BT5pHSTfKsmyQw5o3-re-hXGCcFLB1u0t1pjKSs30nMPpkoR1O-awivt-reNVls3v0YEGswcreA_PZ8VVf2J61nYM58-dgu6QT2c3gA5E6mC9oCIutxTxTddN-g6trgCFYz4lLSMM3-wRFHne0izsD2ZYUEzNU_bccks5FyQ4BaWaypSvguW5xdl-ngdjHOQjr3MD6"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-transparent"></div>
+<div class="absolute bottom-6 left-6">
+<h3 class="font-headline text-2xl font-bold uppercase tracking-wide group-hover:text-primary transition-colors">POS System</h3>
+<p class="text-sm text-on-surface-variant">Business Solutions</p>
+</div>
+</a>
+<a class="group relative overflow-hidden h-80 bg-surface-container-low border border-outline-variant/10 hover:border-primary/40 transition-all duration-500" href="#">
+<img class="absolute inset-0 w-full h-full object-cover opacity-50 group-hover:scale-110 group-hover:opacity-70 transition-all duration-700" data-alt="Security camera lens reflecting city lights in a dark corridor" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCTj2ETTEwhQO3-qkap6GaKAFZcYcUku2ZoNxIRRDKc2lkUSYC11pTYhSngNFR8aoa_sX6nMnfKLAwa1lyugI_Nu7mY1aT1g3j_jpVY_JMgGmhmc0WaIcxlZWddiVDpwQTdPWZsvcVujneXvOF6m4lYGeGanQ6Qe0zjpMnaWtmzueRI4U0Tt3ZzIYdIC7K5U3EjZxIR2Yu8K2sC9hikPPA5YjVJl9JakHksH5RHiPQkXC2T3zAWh3UVat-9KUiqVgXRCrhnlrxsR_cT"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-transparent"></div>
+<div class="absolute bottom-6 left-6">
+<h3 class="font-headline text-2xl font-bold uppercase tracking-wide group-hover:text-primary transition-colors">Network &amp; CCTV</h3>
+<p class="text-sm text-on-surface-variant">Surveillance &amp; Wi-Fi</p>
+</div>
+</a>
+<a class="group relative overflow-hidden h-80 bg-surface-container-low border border-outline-variant/10 hover:border-primary/40 transition-all duration-500" href="#">
+<img class="absolute inset-0 w-full h-full object-cover opacity-50 group-hover:scale-110 group-hover:opacity-70 transition-all duration-700" data-alt="Collection of high quality used tech components on a clean workbench" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBL70eyJN70BodOxuD0AiEUj5B_mCXufHsy7D6K-ZJFJuR2AQ3yhtDyVSQnGvK1a0huMw571xnNJPAOrG_7JyEOw2aPZ8jZOKp77Iz2hWDibHQszRggpxEvSWujBvdisF-nVcemE8N1CGKMmYffCCqfs2eeGZljTNDP1p5Y0N4uJDPVAlwd2CYy-sAOt4Fd96S2ddGq7bHPME9V3uNw6zFDcvRetIlEtJ_X8PUVOrGZWOmWXzwL0AqcEbS960YUU0_fvBmJ52URbnbG"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-transparent"></div>
+<div class="absolute bottom-6 left-6">
+<h3 class="font-headline text-2xl font-bold uppercase tracking-wide group-hover:text-primary transition-colors">Used Items</h3>
+<p class="text-sm text-on-surface-variant">Quality Verified</p>
+</div>
+</a>
+</div>
+</div>
+</section>
+<!-- Special Offers Banner -->
+<section class="relative py-12 overflow-hidden monolith-gradient">
+<div class="absolute inset-0 opacity-20 bg-[url('https://www.transparenttextures.com/patterns/carbon-fibre.png')]"></div>
+<div class="max-w-7xl mx-auto px-8 flex flex-col md:flex-row items-center justify-between relative z-10">
+<div class="flex items-center gap-8 mb-8 md:mb-0">
+<h2 class="font-headline text-4xl md:text-5xl font-black text-on-primary italic tracking-tighter">SPECIAL OFFERS</h2>
+<div class="hidden lg:flex gap-4 items-center">
+<span class="text-on-primary/70 uppercase text-xs font-bold tracking-widest">Ending In:</span>
+<div class="flex gap-2">
+<div class="bg-on-primary text-primary px-3 py-2 font-headline font-bold text-xl">18</div>
+<div class="bg-on-primary text-primary px-3 py-2 font-headline font-bold text-xl">45</div>
+<div class="bg-on-primary text-primary px-3 py-2 font-headline font-bold text-xl">12</div>
+</div>
+</div>
+</div>
+<button class="bg-on-primary text-primary px-8 py-3 font-headline font-bold uppercase tracking-widest hover:bg-surface hover:text-white transition-colors">Claim Discount</button>
+</div>
+</section>
+<!-- Featured Products -->
+<section class="py-24 px-8">
+<div class="max-w-7xl mx-auto">
+<div class="flex items-center justify-between mb-12">
+<h2 class="font-headline text-4xl font-bold uppercase tracking-tight">Featured Gear</h2>
+<div class="flex gap-2">
+<button class="p-2 border border-outline-variant/30 hover:border-primary transition-colors">
+<span class="material-symbols-outlined" data-icon="chevron_left">chevron_left</span>
+</button>
+<button class="p-2 border border-outline-variant/30 hover:border-primary transition-colors">
+<span class="material-symbols-outlined" data-icon="chevron_right">chevron_right</span>
+</button>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Product Card -->
+<div class="group bg-surface-container-low border border-outline-variant/10 hover:border-primary/20 transition-all p-4">
+<div class="relative mb-4 aspect-square overflow-hidden bg-surface-container-high">
+<span class="absolute top-2 left-2 z-10 bg-tertiary-container text-on-tertiary-container text-[10px] font-bold px-2 py-0.5 uppercase">Sale 15%</span>
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="High end luxury workstation laptop on a clean desk background with blue lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuByHs6ihimFeIW7ld9M59eqTrLbrRPTebf4ZdwQNB01otbjyBhrCXEHmyHyeXuLjh8DksFRkTUiXusVWj62Tt9eXvUFnRjvf2tttrYDKuN0VRDfpGmlV5vbQM1VXesfg-rb_0wdZ5l-TPTvcEmdwXCfF5yMXn19XygtV9QyDv61JOiiCoXv8XEktDKxf1cSPRc-KKwu05f00qX0NqZxybI2aZAN9DeNqBt2jp5ltMJjzHRqa8UU84ZxN75LCJqaSZAcr_4qmKgw8gJh"/>
+</div>
+<h4 class="font-headline font-bold text-lg mb-1 truncate">ROG Zephyrus G14</h4>
+<p class="text-xs text-on-surface-variant mb-4">RTX 4060, Ryzen 9, 32GB RAM</p>
+<div class="flex items-center justify-between">
+<div>
+<div class="text-primary font-headline font-bold text-xl">LKR 455,000</div>
+<div class="text-xs text-on-surface-variant line-through">LKR 495,000</div>
+</div>
+<button class="bg-primary-container/20 p-2 text-primary hover:bg-primary hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined" data-icon="add_shopping_cart">add_shopping_cart</span>
+</button>
+</div>
+</div>
+<!-- Product Card 2 -->
+<div class="group bg-surface-container-low border border-outline-variant/10 hover:border-primary/20 transition-all p-4">
+<div class="relative mb-4 aspect-square overflow-hidden bg-surface-container-high">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Professional NVIDIA graphics card with large triple fans and copper heat pipes" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA7cc8GPHQ_171M3kpsmG0y8pGv9yPTU8LhDeBN08kvTBkHMLoINdfm62DDiZmF1rkBI4hqDAbXrcrpJZuWxb-JKhtFnSdpXSyGDX3qwddwpnGrSIbXAyGSIVOKY3bJS01jp-jQZP8PWfetfZn-793i3D9Q-4j3cbAss_43Yn62G5SgNkdacWPs7s1QzEDvBbuByks9fqTj3Lvnt83mgzZ9E70aflAZxEA6RhdtUBeNFiAO5yaDIk-3-Jcx2745sJP24z_PFP8lswpe"/>
+</div>
+<h4 class="font-headline font-bold text-lg mb-1 truncate">RTX 4080 Super OC</h4>
+<p class="text-xs text-on-surface-variant mb-4">16GB GDDR6X, Triple Fan</p>
+<div class="flex items-center justify-between">
+<div>
+<div class="text-primary font-headline font-bold text-xl">LKR 385,000</div>
+</div>
+<button class="bg-primary-container/20 p-2 text-primary hover:bg-primary hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined" data-icon="add_shopping_cart">add_shopping_cart</span>
+</button>
+</div>
+</div>
+<!-- Product Card 3 -->
+<div class="group bg-surface-container-low border border-outline-variant/10 hover:border-primary/20 transition-all p-4">
+<div class="relative mb-4 aspect-square overflow-hidden bg-surface-container-high">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Modern high refresh rate gaming monitor showing a vibrant digital landscape" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBvov5RSdSv7AadmjA_j6jz5F2eOGNGdMqc-Szjj0dCPK_3-ml4UNoXMSdmsfzD622le5qrj5rBxKjmXao2tiTUobF-eVD39pPv_KCznTYYZoDmZ35C7MPM5b-9SpTSynoVsFBbDJs-07Y1_HvGC94uPv8H7laYiDKUPNHCDXuxtoIcKuognRukEGrJvU2BzNKlIntDIfLYOYwVbe_JssEvJV_LDbFRzJeoHgqce4xciijDs5y1ANQykIEDVtGXgUAaC0D6AoDa5yau"/>
+</div>
+<h4 class="font-headline font-bold text-lg mb-1 truncate">Odyssey G7 27"</h4>
+<p class="text-xs text-on-surface-variant mb-4">240Hz, 1ms, QLED Curved</p>
+<div class="flex items-center justify-between">
+<div>
+<div class="text-primary font-headline font-bold text-xl">LKR 189,000</div>
+</div>
+<button class="bg-primary-container/20 p-2 text-primary hover:bg-primary hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined" data-icon="add_shopping_cart">add_shopping_cart</span>
+</button>
+</div>
+</div>
+<!-- Product Card 4 -->
+<div class="group bg-surface-container-low border border-outline-variant/10 hover:border-primary/20 transition-all p-4">
+<div class="relative mb-4 aspect-square overflow-hidden bg-surface-container-high">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Sleek wireless mechanical gaming mouse on a dark textured mousepad" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBHldMfXiTRuRDlXqXk8EhxP8MxYaDyYXdQU2OiWQ-hE45cdbapB5syxFzU2f6Q6VkIh51UXCFKRAOHqXJWlQyUgoBkPoQrMwkTe19tvoTo_G6mdIFojLUkf48qlAAM43-MzXSgPmisl0IzfQSEYDGqrlGIbgCtrrE8W0mRBG7m2dN8_CuDReifCp6uY9kuBcgvmWIhfd_evW-D8A5e4WeGJV3NjjS6Rw4p8aC9MLfMsKHNAlIm0FOqWex46tnrh4mu3y1aBqt8V8rU"/>
+</div>
+<h4 class="font-headline font-bold text-lg mb-1 truncate">Logitech G Pro X Superlight</h4>
+<p class="text-xs text-on-surface-variant mb-4">Ultralight Wireless Gaming</p>
+<div class="flex items-center justify-between">
+<div>
+<div class="text-primary font-headline font-bold text-xl">LKR 42,500</div>
+</div>
+<button class="bg-primary-container/20 p-2 text-primary hover:bg-primary hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined" data-icon="add_shopping_cart">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Brands Marquee -->
+<section class="py-16 border-y border-outline-variant/10 overflow-hidden bg-surface-container-lowest">
+<div class="animate-marquee gap-24 items-center">
+<span class="font-headline text-3xl font-black text-on-surface-variant/20 tracking-tighter uppercase px-8">Intel</span>
+<span class="font-headline text-3xl font-black text-on-surface-variant/20 tracking-tighter uppercase px-8">AMD</span>
+<span class="font-headline text-3xl font-black text-on-surface-variant/20 tracking-tighter uppercase px-8">Asus</span>
+<span class="font-headline text-3xl font-black text-on-surface-variant/20 tracking-tighter uppercase px-8">MSI</span>
+<span class="font-headline text-3xl font-black text-on-surface-variant/20 tracking-tighter uppercase px-8">Gigabyte</span>
+<span class="font-headline text-3xl font-black text-on-surface-variant/20 tracking-tighter uppercase px-8">NVIDIA</span>
+<span class="font-headline text-3xl font-black text-on-surface-variant/20 tracking-tighter uppercase px-8">Corsair</span>
+<span class="font-headline text-3xl font-black text-on-surface-variant/20 tracking-tighter uppercase px-8">Razer</span>
+<!-- Duplicate for loop -->
+<span class="font-headline text-3xl font-black text-on-surface-variant/20 tracking-tighter uppercase px-8">Intel</span>
+<span class="font-headline text-3xl font-black text-on-surface-variant/20 tracking-tighter uppercase px-8">AMD</span>
+<span class="font-headline text-3xl font-black text-on-surface-variant/20 tracking-tighter uppercase px-8">Asus</span>
+<span class="font-headline text-3xl font-black text-on-surface-variant/20 tracking-tighter uppercase px-8">MSI</span>
+<span class="font-headline text-3xl font-black text-on-surface-variant/20 tracking-tighter uppercase px-8">Gigabyte</span>
+<span class="font-headline text-3xl font-black text-on-surface-variant/20 tracking-tighter uppercase px-8">NVIDIA</span>
+<span class="font-headline text-3xl font-black text-on-surface-variant/20 tracking-tighter uppercase px-8">Corsair</span>
+<span class="font-headline text-3xl font-black text-on-surface-variant/20 tracking-tighter uppercase px-8">Razer</span>
+</div>
+</section>
+<!-- Newsletter Section -->
+<section class="py-24 px-8 relative overflow-hidden">
+<div class="absolute top-0 right-0 w-1/3 h-full bg-primary/5 blur-[120px] rounded-full -translate-y-1/2 translate-x-1/2"></div>
+<div class="max-w-4xl mx-auto text-center relative z-10">
+<h2 class="font-headline text-4xl font-bold mb-6">JOIN THE NEXUS</h2>
+<p class="text-on-surface-variant mb-10 max-w-lg mx-auto italic">Get exclusive access to component drops, limited edition hardware, and local events in Kurunegala.</p>
+<form class="flex flex-col sm:flex-row gap-4 max-w-2xl mx-auto">
+<input class="flex-grow bg-surface-container-high border-b border-x-0 border-t-0 border-outline-variant focus:border-primary focus:ring-0 text-on-surface px-6 py-4 uppercase font-headline tracking-widest text-sm" placeholder="ENTER YOUR EMAIL" type="email"/>
+<button class="bg-primary text-on-primary px-10 py-4 font-headline font-bold uppercase tracking-widest kinetic-glow hover:bg-primary-container transition-colors" type="submit">Subscribe</button>
+</form>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-slate-950 w-full border-t border-blue-900/20">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 px-12 py-16 w-full max-w-7xl mx-auto">
+<div class="col-span-1 md:col-span-1">
+<a class="font-space-grotesk text-xl text-blue-200 mb-6 block" href="#">Nex Computers</a>
+<p class="text-slate-500 font-inter text-sm mb-6">The leading technology partner in North Western Province, providing cutting-edge hardware and engineering expertise.</p>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-slate-500 hover:text-blue-300 cursor-pointer transition-transform hover:translate-x-1" data-icon="public">public</span>
+<span class="material-symbols-outlined text-slate-500 hover:text-blue-300 cursor-pointer transition-transform hover:translate-x-1" data-icon="share">share</span>
+<span class="material-symbols-outlined text-slate-500 hover:text-blue-300 cursor-pointer transition-transform hover:translate-x-1" data-icon="alternate_email">alternate_email</span>
+</div>
+</div>
+<div>
+<h4 class="text-blue-300 font-inter text-sm font-bold uppercase tracking-widest mb-6">Quick Links</h4>
+<ul class="space-y-3">
+<li><a class="text-slate-500 hover:text-blue-300 transition-transform hover:translate-x-1 inline-block font-inter text-sm" href="#">Home</a></li>
+<li><a class="text-slate-500 hover:text-blue-300 transition-transform hover:translate-x-1 inline-block font-inter text-sm" href="#">My Orders</a></li>
+<li><a class="text-slate-500 hover:text-blue-300 transition-transform hover:translate-x-1 inline-block font-inter text-sm" href="#">Service Center</a></li>
+<li><a class="text-slate-500 hover:text-blue-300 transition-transform hover:translate-x-1 inline-block font-inter text-sm" href="#">Return Policy</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-blue-300 font-inter text-sm font-bold uppercase tracking-widest mb-6">Categories</h4>
+<ul class="space-y-3">
+<li><a class="text-slate-500 hover:text-blue-300 transition-transform hover:translate-x-1 inline-block font-inter text-sm" href="#">Processors</a></li>
+<li><a class="text-slate-500 hover:text-blue-300 transition-transform hover:translate-x-1 inline-block font-inter text-sm" href="#">Motherboards</a></li>
+<li><a class="text-slate-500 hover:text-blue-300 transition-transform hover:translate-x-1 inline-block font-inter text-sm" href="#">Gaming Gear</a></li>
+<li><a class="text-slate-500 hover:text-blue-300 transition-transform hover:translate-x-1 inline-block font-inter text-sm" href="#">Office Setup</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-blue-300 font-inter text-sm font-bold uppercase tracking-widest mb-6">Contact Info</h4>
+<div class="space-y-4">
+<div class="flex gap-3 items-start">
+<span class="material-symbols-outlined text-blue-300 text-lg" data-icon="location_on">location_on</span>
+<p class="text-slate-500 font-inter text-sm">142, Kandy Road,<br/>Kurunegala, Sri Lanka.</p>
+</div>
+<div class="flex gap-3 items-center">
+<span class="material-symbols-outlined text-blue-300 text-lg" data-icon="phone">phone</span>
+<p class="text-slate-500 font-inter text-sm">+94 37 222 1234</p>
+</div>
+<div class="flex gap-3 items-center">
+<span class="material-symbols-outlined text-blue-300 text-lg" data-icon="mail">mail</span>
+<p class="text-slate-500 font-inter text-sm">support@nexcomputers.lk</p>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-slate-900/50 py-8 px-12 border-t border-blue-900/10">
+<div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-slate-500 font-inter text-sm">© 2024 Nex Computers. Kurunegala, Sri Lanka.</p>
+<div class="flex gap-8">
+<a class="text-slate-500 hover:text-blue-300 transition-colors font-inter text-xs uppercase tracking-tighter" href="#">Privacy Policy</a>
+<a class="text-slate-500 hover:text-blue-300 transition-colors font-inter text-xs uppercase tracking-tighter" href="#">Terms of Service</a>
+</div>
+</div>
+</div>
+</footer>
+</body></html>

@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface": "#0c1324",
+                      "on-error-container": "#ffdad6",
+                      "tertiary-container": "#ff5545",
+                      "surface-variant": "#2e3447",
+                      "on-primary-fixed": "#001a42",
+                      "primary-fixed": "#d8e2ff",
+                      "on-surface": "#dce1fb",
+                      "primary-fixed-dim": "#adc6ff",
+                      "on-primary": "#002e6a",
+                      "surface-container-lowest": "#070d1f",
+                      "surface-container-high": "#23293c",
+                      "on-secondary-fixed-variant": "#38466a",
+                      "inverse-on-surface": "#2a3043",
+                      "on-tertiary-container": "#5c0002",
+                      "surface-bright": "#33394c",
+                      "on-secondary-container": "#a6b4de",
+                      "on-tertiary-fixed": "#410001",
+                      "primary-container": "#4d8eff",
+                      "tertiary": "#ffb4a9",
+                      "error": "#ffb4ab",
+                      "on-secondary-fixed": "#0a1a3c",
+                      "surface-container-low": "#151b2d",
+                      "surface-container-highest": "#2e3447",
+                      "outline": "#8c909f",
+                      "on-surface-variant": "#c2c6d6",
+                      "on-tertiary-fixed-variant": "#930005",
+                      "outline-variant": "#424754",
+                      "primary": "#adc6ff",
+                      "on-secondary": "#212f52",
+                      "on-background": "#dce1fb",
+                      "on-error": "#690005",
+                      "secondary": "#b7c6f1",
+                      "inverse-surface": "#dce1fb",
+                      "on-primary-fixed-variant": "#004395",
+                      "on-primary-container": "#00285d",
+                      "tertiary-fixed": "#ffdad5",
+                      "tertiary-fixed-dim": "#ffb4a9",
+                      "surface-tint": "#adc6ff",
+                      "error-container": "#93000a",
+                      "secondary-container": "#38466a",
+                      "inverse-primary": "#005ac2",
+                      "surface-container": "#191f31",
+                      "secondary-fixed": "#dae2ff",
+                      "background": "#0c1324",
+                      "surface-dim": "#0c1324",
+                      "on-tertiary": "#690002",
+                      "secondary-fixed-dim": "#b7c6f1"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "fontFamily": {
+                      "headline": ["Space Grotesk"],
+                      "body": ["Inter"],
+                      "label": ["Inter"]
+              }
+            },
+          }
+        }
+      </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-panel {
+            background: rgba(46, 52, 71, 0.6);
+            backdrop-filter: blur(12px);
+        }
+        .glow-primary {
+            box-shadow: 0 0 15px 2px rgba(173, 198, 255, 0.3);
+        }
+        .tonal-shift {
+            background: linear-gradient(180deg, rgba(77, 142, 255, 0.05) 0%, transparent 100%);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary/30">
+<!-- Top Navigation Shell -->
+<nav class="fixed top-0 w-full z-50 bg-slate-900/60 backdrop-blur-xl flex justify-between items-center px-8 py-4 max-w-full shadow-[0_0_15px_rgba(173,198,255,0.15)]">
+<div class="text-2xl font-bold tracking-widest text-blue-200 font-headline uppercase">Nex Computers</div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="font-headline tracking-tight uppercase text-blue-200 relative after:content-[''] after:absolute after:-bottom-1 after:left-1/2 after:-translate-x-1/2 after:w-1 after:h-1 after:bg-blue-400 after:rounded-full after:shadow-[0_0_8px_#adc6ff]" href="#">Laptops</a>
+<a class="font-headline tracking-tight uppercase text-slate-400 hover:text-blue-100 transition-colors" href="#">Components</a>
+<a class="font-headline tracking-tight uppercase text-slate-400 hover:text-blue-100 transition-colors" href="#">Network &amp; CCTV</a>
+<a class="font-headline tracking-tight uppercase text-slate-400 hover:text-blue-100 transition-colors" href="#">Accessories</a>
+</div>
+<div class="flex items-center gap-6">
+<div class="hidden lg:flex items-center gap-2 text-blue-200 font-headline text-xs tracking-widest">
+<span>LKR/USD</span>
+</div>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-blue-200 cursor-pointer">favorite</span>
+<span class="material-symbols-outlined text-blue-200 cursor-pointer">account_circle</span>
+<div class="relative group">
+<span class="material-symbols-outlined text-blue-200 cursor-pointer">shopping_cart</span>
+<span class="absolute -top-2 -right-2 bg-primary-container text-on-primary-container text-[10px] px-1.5 rounded-full">3</span>
+</div>
+</div>
+</div>
+</nav>
+<main class="pt-24 pb-20 px-4 md:px-12 max-w-7xl mx-auto">
+<!-- Breadcrumb -->
+<nav class="mb-12 flex items-center gap-2 text-xs font-label uppercase tracking-widest text-on-surface-variant">
+<a class="hover:text-primary transition-colors" href="#">Home</a>
+<span class="material-symbols-outlined text-[10px]">chevron_right</span>
+<a class="hover:text-primary transition-colors" href="#">Laptops</a>
+<span class="material-symbols-outlined text-[10px]">chevron_right</span>
+<a class="hover:text-primary transition-colors" href="#">Gaming Laptops</a>
+<span class="material-symbols-outlined text-[10px]">chevron_right</span>
+<span class="text-primary/60">Asus ROG Strix</span>
+</nav>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+<!-- Left Column: Gallery -->
+<div class="lg:col-span-7 flex flex-col gap-4">
+<div class="relative aspect-[4/3] bg-surface-container-low rounded overflow-hidden group">
+<img class="w-full h-full object-cover" data-alt="Close-up profile shot of a sleek high-end gaming laptop with vibrant RGB keyboard lighting in a dark moody tech studio" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB4gBGK3Pbk8LQ1fcnlskqv6jMsUElCqqfaaFBsx3a7L6NcmQCy5RrS5hlFKjPjWEhpBWeWMTowTVpSqbcF_gfsl02gT_guuK7attoUijZbC0uEuOdYi1uOCozyRbnK3wtnclZQ9qxeYMntDbqokk-iyNwZi1swnaEojmP7obfDopitMxK81QFKXf9B2GzxNWfdlEM3X5jHdHe3AtL_qHekonrEbwSw70Do4Zyu1z0YYUIBWqx0loFb4L1LnyhlRGlWJcSYGsE0UCFO"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface to-transparent opacity-30"></div>
+</div>
+<div class="grid grid-cols-4 gap-4">
+<div class="aspect-square bg-surface-container-highest border border-primary/20 p-2 cursor-pointer">
+<img class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all" data-alt="Side view of a thin gaming laptop showing vent details and high-tech ports in a futuristic dark environment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCI_yc6Xnnyu5-XO1QsexbcjDGtZFoJ-nxN0igHcV2F9cTE_xLA9on_U5hu5VpqAg6Jramj0sI8Sb9iz6tbIBpHNUZbg86YOLl5OF1sq-ty7uxnHLABvAF3Kge1SHn_Urcz4SP13t14Z1flsYEBcx21TBdj1rmbQ5fYa0rUkUwZ8pRXGNjnNdzO2KG56Wsi7t4R3Y_C8dGpTEv2DnnqT17E0lSzH4iRJ9dRJOsEDVuZlko91rKOEbXV58-Muc2ctf2kPb7D4re37hrv"/>
+</div>
+<div class="aspect-square bg-surface-container-low border border-outline-variant/10 p-2 cursor-pointer">
+<img class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all" data-alt="Top-down view of an open laptop screen displaying a vibrant 4K gaming interface with neon accents" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDoOCP6XWjP05CQiO3nNj0Kwhs9Mg7GxaN9n200Z_ws9HbUp2JR3o7WtpN4r9Szqil7R8nyFq-sT1ItgsFezM2o0hfYgLTeYOG3IPeHQDhyVdjWuePvp7v6lR6HxRj0_ALRyYqH-OaQJn4jjrfCINRHt8_zpG_O-CwwcomE18UgqlmEydR_Y1Cxgs_qETvf2c2W3WEG0IbM6pFQmX1vh-L50tPpiaHV7XKEKwfmfOJLSnn272rOcwkGbux-EngNAiGmrkWvzyjen-HO"/>
+</div>
+<div class="aspect-square bg-surface-container-low border border-outline-variant/10 p-2 cursor-pointer">
+<img class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all" data-alt="Close up view of the mechanical keys of a gaming laptop glowing with customizable cyan light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA3blqWGtM8XrcMmgvbRq9hvXhGy14mSpTQXAvQ2CSY6Va5AHO1LGyGLaI9IA3_KhJSCmGT43Gk_CBqv7IGdI77sppnn08_JDYREbwsgx1xytJx3ie4kLNK4bIso-zZp_zLy4oiHCtUUP5ylnygJ4DiqgyDHVxVdzP6KU3aFfV9cm5Vr-s0Ah2IRsz4IJMc8fbn_S4bvy527zNGyR6Vw-d-bZnsicKy1bWB5IN6byRI3O_cwFPoMYrMwpzHO5tzAuyWFUKRe-1zMuZz"/>
+</div>
+<div class="aspect-square bg-surface-container-low border border-outline-variant/10 p-2 cursor-pointer flex items-center justify-center">
+<span class="text-primary font-headline text-lg">+12</span>
+</div>
+</div>
+</div>
+<!-- Right Column: Info -->
+<div class="lg:col-span-5 flex flex-col gap-8">
+<header>
+<div class="flex items-center gap-3 mb-4">
+<span class="px-2 py-0.5 bg-primary/10 text-primary text-[10px] font-bold tracking-tighter uppercase border border-primary/20">ROG SERIES</span>
+<div class="flex items-center gap-1.5">
+<div class="w-2 h-2 rounded-full bg-green-500 shadow-[0_0_8px_#22c55e]"></div>
+<span class="text-[10px] text-green-400 font-bold uppercase tracking-widest">In Stock</span>
+</div>
+</div>
+<h1 class="text-4xl md:text-5xl font-headline font-bold text-on-surface leading-tight mb-2 tracking-tight">ASUS ROG STRIX SCAR 18</h1>
+<p class="text-on-surface-variant font-label text-sm uppercase tracking-widest">Model: G834JY-N6038W | ASUS GLOBAL</p>
+</header>
+<div class="flex flex-col gap-1">
+<span class="text-sm text-primary/70 uppercase tracking-tighter font-bold">Price</span>
+<div class="flex items-baseline gap-4">
+<span class="text-4xl font-headline font-medium text-primary">LKR 385,000</span>
+<span class="text-xl text-on-surface-variant/60 font-light italic">~ $1,280</span>
+</div>
+</div>
+<div class="p-6 bg-surface-container-low border-l-2 border-primary/30 flex flex-col gap-4">
+<div class="flex items-center gap-3 text-sm">
+<span class="material-symbols-outlined text-primary text-xl">verified</span>
+<span class="font-medium">2 Years Local &amp; International Warranty</span>
+</div>
+<div class="flex items-center gap-3 text-sm">
+<span class="material-symbols-outlined text-primary text-xl">local_shipping</span>
+<span>Free Island-wide Delivery (Express)</span>
+</div>
+</div>
+<!-- Product Actions -->
+<div class="flex flex-col gap-6">
+<div class="flex items-center gap-6">
+<div class="flex items-center bg-surface-container-highest border border-outline-variant/20 rounded-none h-14">
+<button class="px-4 hover:text-primary transition-colors h-full flex items-center">
+<span class="material-symbols-outlined">remove</span>
+</button>
+<input class="w-12 bg-transparent border-none text-center font-headline text-lg focus:ring-0" type="text" value="01"/>
+<button class="px-4 hover:text-primary transition-colors h-full flex items-center">
+<span class="material-symbols-outlined">add</span>
+</button>
+</div>
+<button class="flex-grow h-14 bg-gradient-to-r from-primary to-primary-container text-on-primary font-headline font-bold uppercase tracking-widest flex items-center justify-center gap-3 glow-primary transition-transform active:scale-95">
+<span class="material-symbols-outlined">shopping_cart</span>
+                            Add to Cart
+                        </button>
+</div>
+<div class="flex gap-4">
+<button class="flex-1 h-12 border border-outline-variant/30 hover:border-primary/50 text-on-surface-variant hover:text-on-surface transition-all font-label text-xs uppercase tracking-widest flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm">favorite</span>
+                            Add to Wishlist
+                        </button>
+<button class="flex-1 h-12 border border-outline-variant/30 hover:border-primary/50 text-on-surface-variant hover:text-on-surface transition-all font-label text-xs uppercase tracking-widest flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm">compare_arrows</span>
+                            Compare
+                        </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Tabs Section -->
+<div class="mt-24 border-t border-outline-variant/10">
+<div class="flex gap-12 overflow-x-auto no-scrollbar py-6">
+<button class="text-primary font-headline font-bold uppercase tracking-widest text-sm relative after:absolute after:-bottom-6 after:left-0 after:w-full after:h-0.5 after:bg-primary after:shadow-[0_0_8px_#adc6ff]">Description</button>
+<button class="text-on-surface-variant hover:text-primary font-headline font-bold uppercase tracking-widest text-sm transition-colors">Specifications</button>
+<button class="text-on-surface-variant hover:text-primary font-headline font-bold uppercase tracking-widest text-sm transition-colors">Reviews (24)</button>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-16 pt-12">
+<div class="lg:col-span-2 space-y-8">
+<h3 class="text-3xl font-headline font-bold uppercase">Technical Mastery. Unmatched Performance.</h3>
+<p class="text-on-surface-variant leading-relaxed text-lg">
+                        Dominate the battlefield with the all-new ROG Strix SCAR 18. Introducing the SCAR lineup to an 18-inch screen for the first time, see the enemy more clearly than ever before. Powered by a 13th Gen Intel® Core™ i9-13980HX processor and NVIDIA® GeForce RTX™ 4090 Laptop GPU with a max TGP of 175W, the SCAR 18 easily handles even the most demanding games.
+                    </p>
+<div class="grid grid-cols-2 gap-8">
+<div class="bg-surface-container-low p-6 border-l-2 border-primary/20">
+<span class="text-xs font-headline text-primary uppercase tracking-widest">Cooling</span>
+<h4 class="text-xl mt-2 font-bold uppercase">Tri-Fan Technology</h4>
+<p class="text-sm text-on-surface-variant mt-2">Enhanced thermal performance with full-surround vents and Conductonaut Extreme liquid metal.</p>
+</div>
+<div class="bg-surface-container-low p-6 border-l-2 border-primary/20">
+<span class="text-xs font-headline text-primary uppercase tracking-widest">Display</span>
+<h4 class="text-xl mt-2 font-bold uppercase">Nebula HDR</h4>
+<p class="text-sm text-on-surface-variant mt-2">240Hz/3ms Mini LED display with 100% DCI-P3 coverage and 1100 nits peak brightness.</p>
+</div>
+</div>
+</div>
+<!-- Specifications Mini Table -->
+<div class="lg:col-span-1">
+<div class="bg-surface-container-low rounded-none border border-outline-variant/10 overflow-hidden">
+<div class="p-4 bg-surface-container-high border-b border-outline-variant/20">
+<h4 class="font-headline font-bold uppercase text-sm tracking-widest">Core Specs</h4>
+</div>
+<table class="w-full text-xs font-label">
+<tbody><tr class="border-b border-outline-variant/10">
+<td class="p-4 text-on-surface-variant uppercase font-bold w-1/3">Processor</td>
+<td class="p-4 text-on-surface">i9-13980HX 2.2 GHz</td>
+</tr>
+<tr class="border-b border-outline-variant/10">
+<td class="p-4 text-on-surface-variant uppercase font-bold">Graphics</td>
+<td class="p-4 text-on-surface">RTX 4090 (16GB GDDR6)</td>
+</tr>
+<tr class="border-b border-outline-variant/10">
+<td class="p-4 text-on-surface-variant uppercase font-bold">Memory</td>
+<td class="p-4 text-on-surface">32GB DDR5-4800</td>
+</tr>
+<tr class="border-b border-outline-variant/10">
+<td class="p-4 text-on-surface-variant uppercase font-bold">Storage</td>
+<td class="p-4 text-on-surface">2TB PCIe 4.0 NVMe M.2</td>
+</tr>
+<tr>
+<td class="p-4 text-on-surface-variant uppercase font-bold">Display</td>
+<td class="p-4 text-on-surface">18" QHD+ 240Hz</td>
+</tr>
+</tbody></table>
+</div>
+<button class="w-full mt-6 py-4 text-xs font-headline font-bold uppercase text-primary border border-primary/20 hover:bg-primary/5 transition-colors">Download Datasheet (PDF)</button>
+</div>
+</div>
+</div>
+<!-- Related Products -->
+<section class="mt-32">
+<div class="flex justify-between items-end mb-12">
+<div>
+<h2 class="text-4xl font-headline font-bold uppercase tracking-tight">Complete Your Setup</h2>
+<p class="text-on-surface-variant uppercase text-xs tracking-widest mt-2">Curated peripherals for the ultimate experience</p>
+</div>
+<div class="flex gap-2">
+<button class="w-12 h-12 border border-outline-variant/20 flex items-center justify-center hover:bg-primary/5 transition-colors">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<button class="w-12 h-12 border border-outline-variant/20 flex items-center justify-center hover:bg-primary/5 transition-colors">
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Related Card 1 -->
+<div class="bg-surface-container-low group cursor-pointer hover:scale-[1.02] transition-all duration-300">
+<div class="aspect-square relative overflow-hidden bg-surface-container-high">
+<img class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity" data-alt="Modern ergonomic RGB gaming mouse with sharp angles on a high-tech desk setup with blue lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDtssI1PHYikKYUiG6vdzi6qYBeFctWU6TzC2yO2MLE56N7iyS7LbHqwbMczJc9kyM75o1_7cMxR68IuQH2ynD1-Z_oNw1t8u26roSy4FPlFH9DOEjcR1GtUynZS52a6Uhw7xBTAFPC-3TOsOlGcZydFqzVxtYpj7jEy97quOFQ3bVbY_WfA9kaXpzgXGFdNZvHJaWqpItxdgHhSG0e2-P4HPFR0uVQl3Gvkcp4OZMeNW-cMDdhrK5yZAs6DdK3Ib7O6YaM50k95K77"/>
+</div>
+<div class="p-6">
+<span class="text-[10px] text-primary/70 font-bold uppercase tracking-widest">Accessories</span>
+<h4 class="mt-2 font-headline font-bold text-lg leading-tight">ROG Gladius III Wireless</h4>
+<div class="mt-4 flex justify-between items-center">
+<span class="text-primary font-bold">LKR 42,500</span>
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary transition-colors">add_shopping_cart</span>
+</div>
+</div>
+</div>
+<!-- Related Card 2 -->
+<div class="bg-surface-container-low group cursor-pointer hover:scale-[1.02] transition-all duration-300">
+<div class="aspect-square relative overflow-hidden bg-surface-container-high">
+<img class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity" data-alt="Professional wireless gaming headset with large earcups and retractable microphone in a low light studio setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCcS_E_a-Jl0upno0PjngiGIWWUeNa3wrvxCpdTz3m6HJM_7xCXMP9WWjfIyDEU-auxE3c9rfrGzivxRk4Fdx-Stcyz2n33KM5hr9so88XaqP3V0Zd2ayzn60kd63-hiKMeF_JScJxAhIHOOFnSxFcBVxI3PK3Z9-9HGvRs26rEbJU6-uqNpx1bOUB1qsXOkdcutq6Whl8_RWZIzqniy7v4sSi4z7_j4TepPD0zrB_m8r0WWzyAhYqTUnrqepCk-DQj8eo5OgxmUXqN"/>
+</div>
+<div class="p-6">
+<span class="text-[10px] text-primary/70 font-bold uppercase tracking-widest">Audio</span>
+<h4 class="mt-2 font-headline font-bold text-lg leading-tight">ROG Delta S Wireless</h4>
+<div class="mt-4 flex justify-between items-center">
+<span class="text-primary font-bold">LKR 78,000</span>
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary transition-colors">add_shopping_cart</span>
+</div>
+</div>
+</div>
+<!-- Related Card 3 -->
+<div class="bg-surface-container-low group cursor-pointer hover:scale-[1.02] transition-all duration-300">
+<div class="aspect-square relative overflow-hidden bg-surface-container-high">
+<img class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity" data-alt="Compact mechanical gaming keyboard with semi-transparent keycaps and vibrant rainbow lighting effect" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDd2SfJV-rzjiPbs7HMki7vf5WHMsNUQ_tmSLHgQMxfhdXT5gicCSt2Flx3L9Q3AvZVwKTXK9QJ9IxFtnnxiPT1Uy4a83aGJ2hGwlQSrrnUT2VqV74--8tHZPHUIZPHiOsw0OQz8zIOVVv7ts8CeDBlsMQtTduOH4uHwnljn89uWtQ0vo81l6-5QUG1M6YXnqiXC_PFIoEevOii3cpAv_OxfbFj0ryTIIgShThNmHaFB9_5zUUtx0nJCIj90LWZ5BjASuV0Lx7E8fbY"/>
+</div>
+<div class="p-6">
+<span class="text-[10px] text-primary/70 font-bold uppercase tracking-widest">Input</span>
+<h4 class="mt-2 font-headline font-bold text-lg leading-tight">ROG Azoth 75% Mechanical</h4>
+<div class="mt-4 flex justify-between items-center">
+<span class="text-primary font-bold">LKR 95,500</span>
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary transition-colors">add_shopping_cart</span>
+</div>
+</div>
+</div>
+<!-- Related Card 4 -->
+<div class="bg-surface-container-low group cursor-pointer hover:scale-[1.02] transition-all duration-300">
+<div class="aspect-square relative overflow-hidden bg-surface-container-high">
+<img class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity" data-alt="Wide ultra-curved gaming monitor displaying an immersive outer space scene with deep blacks and vibrant nebulae" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBlKciEt8bEBS4FHXBgCg92ZwRp2imZkeFk-YSFuRW1eA9N1I-xDOZHw7zir-A68mX1qiZUfS20JESOhruNKy43bt-1DspiyRLnu0XOxzWpDCQyYkjzH9ig8zohAfwV1AZ1fQLkB7piy1a1sQyP7e_XdQTfF0hjiA2RHxcS6qqcz_aXuLRmL4uRBX0LLY6h5wxyBie1-diHbuuxsSSaUjUU6bUyQ5Bd2rPB1xfriGSHJ_Y8z4HMc74Jc8mq6_KJ6e4fqScoMxpzuExd"/>
+</div>
+<div class="p-6">
+<span class="text-[10px] text-primary/70 font-bold uppercase tracking-widest">Display</span>
+<h4 class="mt-2 font-headline font-bold text-lg leading-tight">ROG Swift PG34VCN OLED</h4>
+<div class="mt-4 flex justify-between items-center">
+<span class="text-primary font-bold">LKR 285,000</span>
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary transition-colors">add_shopping_cart</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Cart Drawer (Simulated Partial Open State) -->
+<div class="fixed top-0 right-0 h-full w-[400px] z-[60] bg-surface shadow-2xl border-l border-outline-variant/20 transform transition-transform duration-500 translate-x-4 group hover:translate-x-0">
+<div class="p-8 h-full flex flex-col">
+<div class="flex justify-between items-center mb-8">
+<h3 class="font-headline font-bold text-2xl uppercase tracking-tighter">Your Cart</h3>
+<span class="material-symbols-outlined cursor-pointer hover:text-primary">close</span>
+</div>
+<div class="flex-grow flex flex-col gap-6 overflow-y-auto no-scrollbar">
+<!-- Cart Item -->
+<div class="flex gap-4 items-center">
+<div class="w-20 h-20 bg-surface-container-low overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Thumbnail of ROG laptop" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAh09ILwEC6eJE4hoGcAc2IMUOsC9Lw-uJSllS680sA6Vwdmp4NVi1GCn24FoifJzzqtpkXjtjgb5jMwNqTaRiAMkzAQE1CcglxgB3fVCErNFrbnGhqBA1FmJdH1EkBUkb1ne1thRAdDv_MJVfE7egTFlWD6YqNEQqyqbCZwGRuOPP1jf70p_UY-XvHHUAiD0ulzk8Cd0OFyJYO82xv3MX7EKnsBcRrGaQv2EBarrmQXWvZGq0ZMds13hAB090mE1hmiu48HyHjF9lM"/>
+</div>
+<div class="flex-grow">
+<h5 class="text-xs font-bold uppercase leading-tight">ASUS ROG STRIX SCAR 18</h5>
+<div class="flex justify-between items-end mt-1">
+<span class="text-primary font-headline text-sm">LKR 385,000</span>
+<span class="text-[10px] text-on-surface-variant uppercase">Qty: 01</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-error/60 hover:text-error cursor-pointer text-lg">delete</span>
+</div>
+<!-- Empty State Filler -->
+<div class="flex gap-4 items-center opacity-40">
+<div class="w-20 h-20 bg-surface-container-low border border-dashed border-outline-variant/30 flex items-center justify-center">
+<span class="material-symbols-outlined">add</span>
+</div>
+<div class="flex-grow h-4 bg-surface-container-low w-full"></div>
+</div>
+</div>
+<div class="mt-auto border-t border-outline-variant/20 pt-8">
+<div class="flex justify-between mb-2">
+<span class="text-on-surface-variant font-label text-sm">Subtotal</span>
+<span class="font-bold text-sm">LKR 385,000</span>
+</div>
+<div class="flex justify-between mb-6">
+<span class="text-on-surface-variant font-label text-sm">Shipping</span>
+<span class="text-green-400 font-bold text-sm">FREE</span>
+</div>
+<button class="w-full h-14 bg-gradient-to-r from-primary to-primary-container text-on-primary font-headline font-bold uppercase tracking-widest glow-primary">Checkout Now</button>
+<button class="w-full mt-3 py-3 text-[10px] font-bold uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors">View full cart</button>
+</div>
+</div>
+<!-- Handle for peek state -->
+<div class="absolute top-1/2 -left-10 w-10 h-20 bg-primary/20 backdrop-blur-md flex items-center justify-center rounded-l-xl cursor-pointer group-hover:opacity-0 transition-opacity">
+<span class="material-symbols-outlined text-primary">shopping_cart</span>
+</div>
+</div>
+<!-- Floating WhatsApp Action -->
+<a class="fixed bottom-8 right-8 w-14 h-14 bg-[#25D366] rounded-full flex items-center justify-center shadow-[0_0_20px_rgba(37,211,102,0.4)] hover:scale-110 transition-transform z-40" href="#">
+<svg class="w-7 h-7 text-white fill-current" viewbox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.417-.003 6.557-5.338 11.892-11.893 11.892-1.997-.001-3.951-.5-5.688-1.448l-6.305 1.652zm6.599-3.835c1.52.909 3.141 1.389 4.802 1.39h.005c5.454 0 9.893-4.439 9.896-9.895.002-2.643-1.029-5.128-2.903-7.003-1.874-1.873-4.359-2.903-7.001-2.903-5.456 0-9.896 4.441-9.898 9.897-.001 1.838.51 3.633 1.48 5.178l-.97 3.543 3.635-.953-1.046.646z"></path></svg>
+</a>
+<!-- Footer Shell -->
+<footer class="w-full border-t border-blue-900/20 bg-slate-950 tonal-shift bg-slate-900/50">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 px-12 py-16 w-full">
+<div class="flex flex-col gap-6">
+<div class="font-space-grotesk text-xl text-blue-200">Nex Computers</div>
+<p class="font-inter text-sm text-slate-500 leading-relaxed max-w-xs">Premium high-performance computing solutions tailored for the creative and competitive edge. Sri Lanka's leading boutique tech destination.</p>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-blue-300">social_leaderboard</span>
+<span class="material-symbols-outlined text-blue-300">alternate_email</span>
+<span class="material-symbols-outlined text-blue-300">hub</span>
+</div>
+</div>
+<div class="flex flex-col gap-4">
+<h6 class="text-blue-300 font-bold uppercase tracking-widest text-xs">Quick Links</h6>
+<a class="font-inter text-sm text-slate-500 hover:text-blue-300 hover:translate-x-1 transition-transform" href="#">Support Center</a>
+<a class="font-inter text-sm text-slate-500 hover:text-blue-300 hover:translate-x-1 transition-transform" href="#">Repair Services</a>
+<a class="font-inter text-sm text-slate-500 hover:text-blue-300 hover:translate-x-1 transition-transform" href="#">Warranty Check</a>
+<a class="font-inter text-sm text-slate-500 hover:text-blue-300 hover:translate-x-1 transition-transform" href="#">Delivery Tracking</a>
+</div>
+<div class="flex flex-col gap-4">
+<h6 class="text-blue-300 font-bold uppercase tracking-widest text-xs">Categories</h6>
+<a class="font-inter text-sm text-slate-500 hover:text-blue-300 hover:translate-x-1 transition-transform" href="#">Workstations</a>
+<a class="font-inter text-sm text-slate-500 hover:text-blue-300 hover:translate-x-1 transition-transform" href="#">Gaming Peripherals</a>
+<a class="font-inter text-sm text-slate-500 hover:text-blue-300 hover:translate-x-1 transition-transform" href="#">Custom PCs</a>
+<a class="font-inter text-sm text-slate-500 hover:text-blue-300 hover:translate-x-1 transition-transform" href="#">Server Grade</a>
+</div>
+<div class="flex flex-col gap-4">
+<h6 class="text-blue-300 font-bold uppercase tracking-widest text-xs">Contact Info</h6>
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-blue-400 text-sm">location_on</span>
+<p class="font-inter text-sm text-slate-500">142, Kandy Road,<br/>Kurunegala, Sri Lanka.</p>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-blue-400 text-sm">call</span>
+<p class="font-inter text-sm text-slate-500">+94 37 222 4545</p>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-blue-400 text-sm">mail</span>
+<p class="font-inter text-sm text-slate-500">info@nexcomputers.lk</p>
+</div>
+</div>
+</div>
+<div class="px-12 py-8 border-t border-blue-900/10 flex justify-between items-center text-xs text-slate-600 font-inter">
+<span>© 2024 Nex Computers. Kurunegala, Sri Lanka.</span>
+<div class="flex gap-6">
+<a class="hover:text-blue-300" href="#">Privacy Policy</a>
+<a class="hover:text-blue-300" href="#">Terms of Service</a>
+</div>
+</div>
+</footer>
+</body></html>

@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Nex Computers | Advanced Technical Solutions</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-variant": "#2e3447",
+                    "primary-container": "#4d8eff",
+                    "on-secondary-container": "#a6b4de",
+                    "error": "#ffb4ab",
+                    "surface-container-low": "#151b2d",
+                    "tertiary": "#ffb4a9",
+                    "surface-container-highest": "#2e3447",
+                    "secondary-fixed": "#dae2ff",
+                    "primary-fixed-dim": "#adc6ff",
+                    "inverse-primary": "#005ac2",
+                    "on-tertiary": "#690002",
+                    "primary-fixed": "#d8e2ff",
+                    "tertiary-fixed": "#ffdad5",
+                    "surface": "#0c1324",
+                    "on-surface-variant": "#c2c6d6",
+                    "on-tertiary-fixed": "#410001",
+                    "on-secondary-fixed-variant": "#38466a",
+                    "tertiary-fixed-dim": "#ffb4a9",
+                    "secondary-fixed-dim": "#b7c6f1",
+                    "on-tertiary-container": "#5c0002",
+                    "on-error-container": "#ffdad6",
+                    "on-surface": "#dce1fb",
+                    "on-secondary-fixed": "#0a1a3c",
+                    "surface-tint": "#adc6ff",
+                    "secondary": "#b7c6f1",
+                    "error-container": "#93000a",
+                    "on-primary-fixed-variant": "#004395",
+                    "on-primary-fixed": "#001a42",
+                    "tertiary-container": "#ff5545",
+                    "on-background": "#dce1fb",
+                    "inverse-on-surface": "#2a3043",
+                    "secondary-container": "#38466a",
+                    "surface-container": "#191f31",
+                    "primary": "#adc6ff",
+                    "on-error": "#690005",
+                    "outline-variant": "#424754",
+                    "on-tertiary-fixed-variant": "#930005",
+                    "on-primary": "#002e6a",
+                    "surface-bright": "#33394c",
+                    "on-secondary": "#212f52",
+                    "surface-container-lowest": "#070d1f",
+                    "surface-container-high": "#23293c",
+                    "background": "#0c1324",
+                    "outline": "#8c909f",
+                    "on-primary-container": "#00285d",
+                    "surface-dim": "#0c1324",
+                    "inverse-surface": "#dce1fb"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Space Grotesk"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .glass-panel {
+            background: rgba(46, 52, 71, 0.6);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+        }
+        .service-card-inner {
+            transition: transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+            transform-style: preserve-3d;
+        }
+        .service-card:hover .service-card-inner {
+            transform: rotateY(180deg);
+        }
+        .card-front, .card-back {
+            backface-visibility: hidden;
+            -webkit-backface-visibility: hidden;
+        }
+        .card-back {
+            transform: rotateY(180deg);
+        }
+        .glow-button {
+            box-shadow: 0 0 15px 2px rgba(173, 198, 255, 0.3);
+        }
+        .glow-button:hover {
+            box-shadow: 0 0 25px 5px rgba(173, 198, 255, 0.5);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar Execution -->
+<header class="fixed top-0 w-full z-50 bg-slate-950/60 backdrop-blur-xl shadow-[0_4px_30px_rgba(0,0,0,0.5)]">
+<div class="flex justify-between items-center px-8 h-20 w-full max-w-screen-2xl mx-auto">
+<div class="text-2xl font-bold tracking-tighter text-blue-200 drop-shadow-[0_0_8px_rgba(173,198,255,0.5)] font-headline">
+                KINETIC_MONOLITH
+            </div>
+<nav class="hidden md:flex items-center space-x-8">
+<a class="font-['Space_Grotesk'] uppercase tracking-widest text-sm text-slate-400 hover:text-blue-100 transition-colors" href="#">Processors</a>
+<a class="font-['Space_Grotesk'] uppercase tracking-widest text-sm text-slate-400 hover:text-blue-100 transition-colors" href="#">Graphics</a>
+<a class="font-['Space_Grotesk'] uppercase tracking-widest text-sm text-slate-400 hover:text-blue-100 transition-colors" href="#">Storage</a>
+<a class="font-['Space_Grotesk'] uppercase tracking-widest text-sm text-blue-200 relative after:content-[''] after:absolute after:-bottom-2 after:left-1/2 after:-translate-x-1/2 after:w-1 after:h-1 after:bg-blue-400 after:rounded-full after:shadow-[0_0_8px_#adc6ff]" href="#">Displays</a>
+<a class="font-['Space_Grotesk'] uppercase tracking-widest text-sm text-slate-400 hover:text-blue-100 transition-colors" href="#">Peripherals</a>
+<a class="font-['Space_Grotesk'] uppercase tracking-widest text-sm text-slate-400 hover:text-blue-100 transition-colors" href="#">Custom_Builds</a>
+</nav>
+<div class="flex items-center space-x-6">
+<button class="material-symbols-outlined text-blue-200 hover:bg-blue-400/5 transition-all duration-300 p-2">shopping_cart</button>
+<button class="material-symbols-outlined text-blue-200 hover:bg-blue-400/5 transition-all duration-300 p-2">account_circle</button>
+<button class="hidden md:block px-6 py-2 bg-gradient-to-r from-primary to-primary-container text-on-primary font-headline uppercase text-xs tracking-widest scale-95 active:scale-90 transition-transform cubic-bezier(0.16,1,0.3,1) glow-button">
+                    Build_PC
+                </button>
+</div>
+</div>
+<div class="bg-gradient-to-b from-blue-400/10 to-transparent h-[1px] w-full"></div>
+</header>
+<main class="pt-20">
+<!-- Hero Section: Advanced Technical Solutions -->
+<section class="relative min-h-[716px] flex items-center overflow-hidden px-8">
+<div class="absolute inset-0 z-0">
+<div class="absolute inset-0 bg-gradient-to-r from-surface via-surface/80 to-transparent z-10"></div>
+<img class="w-full h-full object-cover opacity-40" data-alt="extreme close-up of a high-end liquid cooled server rack with neon blue pulses of light through tubes in a dark room" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCIHsEQzy1n6Gf_cagSwIYKyuu7yK-6jJsV56XhlGwM3Dq1eywhfHxY7MaX6gudlSVV23KnQqAE6etGqkLqaZ1iuzwXUdlm-f695pqisK6n7eWDiK22DYG61-i-eUGnvKNZvmWylDB-mG-2cIP72f1lK30aBxom4bqL6zEjDsiC6-PdFUHlxxlQY1adszmN87kmg7OG5aBboA4BK9jRAR2EkewgbjcF43RTHWr2iPC4BdEdu9lnMHifGpDCVcvkQcYTa0UphLewKAZ4"/>
+</div>
+<div class="relative z-20 max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+<div class="lg:col-span-8">
+<span class="label-md font-headline text-primary tracking-[0.3em] uppercase mb-4 block">Operation: Repair &amp; Install</span>
+<h1 class="display-lg font-headline text-6xl md:text-8xl font-bold tracking-tighter leading-none mb-8">
+                        ADVANCED<br/>
+<span class="text-primary-container">TECHNICAL</span><br/>
+                        SOLUTIONS
+                    </h1>
+<p class="text-xl text-on-surface-variant max-w-xl font-light leading-relaxed mb-10">
+                        Deployment of high-performance diagnostic protocols and hardware restoration. We optimize your digital infrastructure with surgical precision.
+                    </p>
+<div class="flex space-x-4">
+<button class="px-8 py-4 bg-primary text-on-primary font-headline font-bold uppercase tracking-widest text-sm transition-all hover:translate-y-[-2px] glow-button">Initialize Protocol</button>
+<button class="px-8 py-4 border border-outline-variant/30 text-on-surface font-headline font-bold uppercase tracking-widest text-sm hover:border-primary transition-all">View Specs</button>
+</div>
+</div>
+<div class="hidden lg:block lg:col-span-4 relative">
+<div class="absolute -inset-4 bg-primary/10 blur-3xl rounded-full"></div>
+<div class="relative p-8 glass-panel border border-outline-variant/15">
+<div class="flex justify-between mb-8">
+<span class="text-xs font-headline tracking-widest text-primary">SYSTEM_STATUS</span>
+<span class="text-xs font-headline tracking-widest text-success">OPERATIONAL</span>
+</div>
+<div class="space-y-6">
+<div class="h-[2px] bg-surface-container-highest w-full relative overflow-hidden">
+<div class="absolute left-0 top-0 h-full bg-primary w-2/3"></div>
+</div>
+<div class="flex justify-between text-[10px] font-headline text-on-surface-variant uppercase tracking-tighter">
+<span>Diagnostics</span>
+<span>88% Complete</span>
+</div>
+<div class="h-[2px] bg-surface-container-highest w-full relative overflow-hidden">
+<div class="absolute left-0 top-0 h-full bg-tertiary w-1/4"></div>
+</div>
+<div class="flex justify-between text-[10px] font-headline text-on-surface-variant uppercase tracking-tighter">
+<span>Critical Errors</span>
+<span>Minimized</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Services Grid: Asymmetric Bento Style -->
+<section class="py-24 px-8 max-w-screen-2xl mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-8">
+<div>
+<h2 class="text-4xl font-headline font-bold uppercase tracking-tight">Core Services</h2>
+<div class="h-1 w-24 bg-primary mt-4"></div>
+</div>
+<p class="max-w-md text-on-surface-variant text-sm font-light">
+                    Our technical fleet provides end-to-end hardware and software management. Select a sector to view detailed deployment data.
+                </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 perspective-[2000px]">
+<!-- Service Card: PC Repair -->
+<div class="service-card group h-[450px] cursor-pointer">
+<div class="service-card-inner relative w-full h-full">
+<!-- Front -->
+<div class="card-front absolute inset-0 glass-panel border border-outline-variant/10 p-8 flex flex-col">
+<span class="material-symbols-outlined text-primary text-5xl mb-6">computer</span>
+<h3 class="text-2xl font-headline font-bold mb-4 uppercase">PC Repair</h3>
+<p class="text-on-surface-variant text-sm mb-auto">Hardware diagnostics, component replacement, and performance thermal re-pasting.</p>
+<div class="flex items-center text-primary text-xs font-headline tracking-widest group-hover:gap-4 transition-all">
+                                VIEW DETAILS <span class="material-symbols-outlined text-sm ml-2">arrow_forward</span>
+</div>
+</div>
+<!-- Back -->
+<div class="card-back absolute inset-0 bg-primary-container p-8 flex flex-col justify-center text-on-primary-container">
+<h4 class="font-headline font-bold uppercase mb-4">Service Specs</h4>
+<ul class="space-y-3 text-sm font-medium">
+<li class="flex items-start"><span class="material-symbols-outlined text-sm mr-2 mt-0.5">check_circle</span> GPU &amp; CPU Stress Testing</li>
+<li class="flex items-start"><span class="material-symbols-outlined text-sm mr-2 mt-0.5">check_circle</span> Advanced Thermal Management</li>
+<li class="flex items-start"><span class="material-symbols-outlined text-sm mr-2 mt-0.5">check_circle</span> Circuit Board Microsoldering</li>
+<li class="flex items-start"><span class="material-symbols-outlined text-sm mr-2 mt-0.5">check_circle</span> OS Architecture Optimization</li>
+</ul>
+</div>
+</div>
+</div>
+<!-- Service Card: Data Recovery -->
+<div class="service-card group h-[450px] cursor-pointer">
+<div class="service-card-inner relative w-full h-full">
+<div class="card-front absolute inset-0 glass-panel border border-outline-variant/10 p-8 flex flex-col">
+<span class="material-symbols-outlined text-primary text-5xl mb-6">database</span>
+<h3 class="text-2xl font-headline font-bold mb-4 uppercase">Data Recovery</h3>
+<p class="text-on-surface-variant text-sm mb-auto">Forensic recovery from failed NAND, HDD, and RAID arrays with 99% success rate.</p>
+<div class="flex items-center text-primary text-xs font-headline tracking-widest group-hover:gap-4 transition-all">
+                                VIEW DETAILS <span class="material-symbols-outlined text-sm ml-2">arrow_forward</span>
+</div>
+</div>
+<div class="card-back absolute inset-0 bg-secondary-container p-8 flex flex-col justify-center text-on-secondary-container">
+<h4 class="font-headline font-bold uppercase mb-4">Protocol Data</h4>
+<ul class="space-y-3 text-sm font-medium">
+<li class="flex items-start"><span class="material-symbols-outlined text-sm mr-2 mt-0.5">lock_open</span> Bit-level sector cloning</li>
+<li class="flex items-start"><span class="material-symbols-outlined text-sm mr-2 mt-0.5">lock_open</span> Clean-room disk repair</li>
+<li class="flex items-start"><span class="material-symbols-outlined text-sm mr-2 mt-0.5">lock_open</span> Encryption key retrieval</li>
+<li class="flex items-start"><span class="material-symbols-outlined text-sm mr-2 mt-0.5">lock_open</span> Corrupt file reconstruction</li>
+</ul>
+</div>
+</div>
+</div>
+<!-- Service Card: CCTV -->
+<div class="service-card group h-[450px] cursor-pointer">
+<div class="service-card-inner relative w-full h-full">
+<div class="card-front absolute inset-0 glass-panel border border-outline-variant/10 p-8 flex flex-col">
+<span class="material-symbols-outlined text-primary text-5xl mb-6">videocam</span>
+<h3 class="text-2xl font-headline font-bold mb-4 uppercase">CCTV Systems</h3>
+<p class="text-on-surface-variant text-sm mb-auto">Smart surveillance integration with AI motion tracking and remote access.</p>
+<div class="flex items-center text-primary text-xs font-headline tracking-widest group-hover:gap-4 transition-all">
+                                VIEW DETAILS <span class="material-symbols-outlined text-sm ml-2">arrow_forward</span>
+</div>
+</div>
+<div class="card-back absolute inset-0 bg-surface-container-highest p-8 flex flex-col justify-center text-on-surface">
+<h4 class="font-headline font-bold uppercase mb-4">Network Grid</h4>
+<ul class="space-y-3 text-sm font-medium">
+<li class="flex items-start"><span class="material-symbols-outlined text-sm mr-2 mt-0.5">sensors</span> 4K Night Vision Deployment</li>
+<li class="flex items-start"><span class="material-symbols-outlined text-sm mr-2 mt-0.5">sensors</span> Cloud-sync recording</li>
+<li class="flex items-start"><span class="material-symbols-outlined text-sm mr-2 mt-0.5">sensors</span> Mobile alert integration</li>
+<li class="flex items-start"><span class="material-symbols-outlined text-sm mr-2 mt-0.5">sensors</span> Perimeter AI tripwires</li>
+</ul>
+</div>
+</div>
+</div>
+<!-- Service Card: POS Setup -->
+<div class="service-card group h-[450px] cursor-pointer">
+<div class="service-card-inner relative w-full h-full">
+<div class="card-front absolute inset-0 glass-panel border border-outline-variant/10 p-8 flex flex-col">
+<span class="material-symbols-outlined text-primary text-5xl mb-6">point_of_sale</span>
+<h3 class="text-2xl font-headline font-bold mb-4 uppercase">POS Setup</h3>
+<p class="text-on-surface-variant text-sm mb-auto">End-to-end retail terminals with inventory sync and encrypted payment gateways.</p>
+<div class="flex items-center text-primary text-xs font-headline tracking-widest group-hover:gap-4 transition-all">
+                                VIEW DETAILS <span class="material-symbols-outlined text-sm ml-2">arrow_forward</span>
+</div>
+</div>
+<div class="card-back absolute inset-0 bg-slate-800 p-8 flex flex-col justify-center text-blue-100">
+<h4 class="font-headline font-bold uppercase mb-4">Terminal Flow</h4>
+<ul class="space-y-3 text-sm font-medium">
+<li class="flex items-start"><span class="material-symbols-outlined text-sm mr-2 mt-0.5">payments</span> Multi-terminal networking</li>
+<li class="flex items-start"><span class="material-symbols-outlined text-sm mr-2 mt-0.5">payments</span> Inventory API integration</li>
+<li class="flex items-start"><span class="material-symbols-outlined text-sm mr-2 mt-0.5">payments</span> Thermal printer configuration</li>
+<li class="flex items-start"><span class="material-symbols-outlined text-sm mr-2 mt-0.5">payments</span> Secure VPN tunnel setup</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Technical Lead Gen Form -->
+<section class="py-24 bg-surface-container-lowest relative">
+<div class="max-w-4xl mx-auto px-8 relative z-10">
+<div class="text-center mb-16">
+<span class="text-xs font-headline tracking-[0.4em] text-primary uppercase">Contact Terminal</span>
+<h2 class="text-5xl font-headline font-bold mt-4 uppercase tracking-tighter italic">Request Service</h2>
+<p class="text-on-surface-variant mt-4 font-light">Input your technical requirements below. Our dispatch team will respond within 4 business hours.</p>
+</div>
+<form class="space-y-12">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-10">
+<div class="relative group">
+<input class="w-full bg-transparent border-b-2 border-outline-variant/30 py-3 text-on-surface focus:outline-none focus:border-primary transition-colors peer placeholder-transparent" id="name" name="name" placeholder="Operator Name" type="text"/>
+<label class="absolute left-0 -top-6 text-xs font-headline tracking-widest text-on-surface-variant uppercase transition-all peer-placeholder-shown:text-base peer-placeholder-shown:top-3 peer-focus:-top-6 peer-focus:text-xs peer-focus:text-primary" for="name">Operator Name</label>
+</div>
+<div class="relative group">
+<input class="w-full bg-transparent border-b-2 border-outline-variant/30 py-3 text-on-surface focus:outline-none focus:border-primary transition-colors peer placeholder-transparent" id="email" name="email" placeholder="Communication Node" type="email"/>
+<label class="absolute left-0 -top-6 text-xs font-headline tracking-widest text-on-surface-variant uppercase transition-all peer-placeholder-shown:text-base peer-placeholder-shown:top-3 peer-focus:-top-6 peer-focus:text-xs peer-focus:text-primary" for="email">Communication Node (Email)</label>
+</div>
+<div class="relative group">
+<select class="w-full bg-transparent border-b-2 border-outline-variant/30 py-3 text-on-surface focus:outline-none focus:border-primary transition-colors appearance-none" id="service" name="service">
+<option class="bg-surface" value="repair">Hardware Repair</option>
+<option class="bg-surface" value="recovery">Data Recovery</option>
+<option class="bg-surface" value="cctv">Surveillance Install</option>
+<option class="bg-surface" value="pos">POS Deployment</option>
+</select>
+<label class="absolute left-0 -top-6 text-xs font-headline tracking-widest text-primary uppercase">Service Sector</label>
+<span class="material-symbols-outlined absolute right-0 bottom-3 pointer-events-none text-on-surface-variant">expand_more</span>
+</div>
+<div class="relative group">
+<input class="w-full bg-transparent border-b-2 border-outline-variant/30 py-3 text-on-surface focus:outline-none focus:border-primary transition-colors peer placeholder-transparent" id="serial" name="serial" placeholder="Device Serial (Optional)" type="text"/>
+<label class="absolute left-0 -top-6 text-xs font-headline tracking-widest text-on-surface-variant uppercase transition-all peer-placeholder-shown:text-base peer-placeholder-shown:top-3 peer-focus:-top-6 peer-focus:text-xs peer-focus:text-primary" for="serial">Device Serial Number</label>
+</div>
+</div>
+<div class="relative">
+<textarea class="w-full bg-transparent border-b-2 border-outline-variant/30 py-3 text-on-surface focus:outline-none focus:border-primary transition-colors peer placeholder-transparent" id="message" placeholder="Technical Logs" rows="4"></textarea>
+<label class="absolute left-0 -top-6 text-xs font-headline tracking-widest text-on-surface-variant uppercase transition-all peer-placeholder-shown:text-base peer-placeholder-shown:top-3 peer-focus:-top-6 peer-focus:text-xs peer-focus:text-primary" for="message">Technical Logs / Issue Description</label>
+</div>
+<div class="flex justify-center pt-8">
+<button class="group relative px-12 py-5 bg-primary text-on-primary font-headline font-extrabold uppercase tracking-[0.2em] overflow-hidden transition-all glow-button scale-100 active:scale-95" type="submit">
+<span class="relative z-10 flex items-center gap-3">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">bolt</span>
+                                Initialize Request
+                            </span>
+</button>
+</div>
+</form>
+</div>
+<!-- Abstract background element -->
+<div class="absolute right-0 bottom-0 opacity-10 pointer-events-none translate-x-1/4 translate-y-1/4">
+<div class="w-96 h-96 border-[40px] border-primary rounded-full blur-2xl"></div>
+</div>
+</section>
+</main>
+<!-- Footer Execution -->
+<footer class="bg-slate-900 w-full mt-auto py-12 px-8 font-['Inter'] text-xs tracking-tight">
+<div class="grid grid-cols-2 md:grid-cols-4 gap-8 max-w-7xl mx-auto">
+<div class="col-span-2">
+<div class="font-['Space_Grotesk'] font-bold text-blue-200 text-xl mb-4">KINETIC MONOLITH</div>
+<p class="text-slate-500 max-w-xs mb-6 leading-relaxed">
+                    Premium computing architectures and technical services for the modern data monolith. Engineering excellence since 2024.
+                </p>
+<div class="text-blue-200 font-bold mb-1">© 2024 KINETIC MONOLITH IT. COLOMBO, SRI LANKA.</div>
+</div>
+<div class="flex flex-col space-y-3">
+<div class="text-blue-200 font-bold mb-2 uppercase tracking-widest text-[10px]">Operations</div>
+<a class="text-slate-500 hover:text-blue-300 underline-offset-4 hover:underline transition-opacity opacity-80 hover:opacity-100" href="#">Warranty Policy</a>
+<a class="text-slate-500 hover:text-blue-300 underline-offset-4 hover:underline transition-opacity opacity-80 hover:opacity-100" href="#">Service Center</a>
+<a class="text-slate-500 hover:text-blue-300 underline-offset-4 hover:underline transition-opacity opacity-80 hover:opacity-100" href="#">Shipping Info</a>
+</div>
+<div class="flex flex-col space-y-3">
+<div class="text-blue-200 font-bold mb-2 uppercase tracking-widest text-[10px]">Registry</div>
+<a class="text-slate-500 hover:text-blue-300 underline-offset-4 hover:underline transition-opacity opacity-80 hover:opacity-100" href="#">Corporate Sales</a>
+<a class="text-slate-500 hover:text-blue-300 underline-offset-4 hover:underline transition-opacity opacity-80 hover:opacity-100" href="#">Contact Us</a>
+<a class="text-slate-500 hover:text-blue-300 underline-offset-4 hover:underline transition-opacity opacity-80 hover:opacity-100" href="#">Privacy Registry</a>
+</div>
+</div>
+</footer>
+</body></html>

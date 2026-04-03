@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-high": "#23293c",
+                        "surface-container-lowest": "#070d1f",
+                        "on-primary": "#002e6a",
+                        "primary-fixed-dim": "#adc6ff",
+                        "on-surface": "#dce1fb",
+                        "primary-fixed": "#d8e2ff",
+                        "on-primary-fixed": "#001a42",
+                        "tertiary-container": "#ff5545",
+                        "surface-variant": "#2e3447",
+                        "on-error-container": "#ffdad6",
+                        "surface": "#0c1324",
+                        "outline": "#8c909f",
+                        "surface-container-low": "#151b2d",
+                        "surface-container-highest": "#2e3447",
+                        "on-secondary-fixed": "#0a1a3c",
+                        "error": "#ffb4ab",
+                        "tertiary": "#ffb4a9",
+                        "primary-container": "#4d8eff",
+                        "on-tertiary-fixed": "#410001",
+                        "surface-bright": "#33394c",
+                        "on-tertiary-container": "#5c0002",
+                        "on-secondary-container": "#a6b4de",
+                        "on-secondary-fixed-variant": "#38466a",
+                        "inverse-on-surface": "#2a3043",
+                        "secondary": "#b7c6f1",
+                        "inverse-surface": "#dce1fb",
+                        "on-error": "#690005",
+                        "on-secondary": "#212f52",
+                        "on-background": "#dce1fb",
+                        "primary": "#adc6ff",
+                        "outline-variant": "#424754",
+                        "on-tertiary-fixed-variant": "#930005",
+                        "on-surface-variant": "#c2c6d6",
+                        "secondary-fixed-dim": "#b7c6f1",
+                        "on-tertiary": "#690002",
+                        "surface-dim": "#0c1324",
+                        "surface-container": "#191f31",
+                        "secondary-fixed": "#dae2ff",
+                        "background": "#0c1324",
+                        "inverse-primary": "#005ac2",
+                        "secondary-container": "#38466a",
+                        "surface-tint": "#adc6ff",
+                        "error-container": "#93000a",
+                        "tertiary-fixed-dim": "#ffb4a9",
+                        "tertiary-fixed": "#ffdad5",
+                        "on-primary-container": "#00285d",
+                        "on-primary-fixed-variant": "#004395"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Space Grotesk"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-panel {
+            background: rgba(46, 52, 71, 0.6);
+            backdrop-filter: blur(20px);
+        }
+        .glow-hover:hover {
+            box-shadow: 0 0 15px 2px rgba(173, 198, 255, 0.3);
+        }
+        .kinetic-gradient {
+            background: linear-gradient(45deg, #adc6ff, #4d8eff);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary selection:text-on-primary">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-[#0c1324]/60 backdrop-blur-xl shadow-[0_0_15px_2px_rgba(173,198,255,0.1)]">
+<div class="flex justify-between items-center w-full px-8 h-20 max-w-screen-2xl mx-auto">
+<div class="text-2xl font-bold tracking-tighter text-[#adc6ff] font-['Space_Grotesk']">NEX</div>
+<div class="hidden md:flex items-center space-x-8 font-['Space_Grotesk'] tracking-tight">
+<a class="text-[#c2c6d6] hover:text-[#adc6ff] transition-colors" href="#">Processors</a>
+<a class="text-[#c2c6d6] hover:text-[#adc6ff] transition-colors" href="#">Graphics</a>
+<a class="text-[#c2c6d6] hover:text-[#adc6ff] transition-colors" href="#">Storage</a>
+<a class="text-[#c2c6d6] hover:text-[#adc6ff] transition-colors" href="#">Cooling</a>
+<a class="text-[#c2c6d6] hover:text-[#adc6ff] transition-colors" href="#">Peripherals</a>
+<a class="text-[#c2c6d6] hover:text-[#adc6ff] transition-colors" href="#">Workstations</a>
+</div>
+<div class="flex items-center space-x-6">
+<button class="hover:bg-[#2e3447]/40 p-2 rounded-full transition-all duration-300 scale-95 active:scale-90">
+<span class="material-symbols-outlined text-[#adc6ff]">shopping_cart</span>
+</button>
+<button class="hover:bg-[#2e3447]/40 p-2 rounded-full transition-all duration-300 scale-95 active:scale-90">
+<span class="material-symbols-outlined text-[#adc6ff]">person</span>
+</button>
+</div>
+</div>
+</nav>
+<main class="pt-32 pb-24 px-6 md:px-12 max-w-screen-2xl mx-auto">
+<!-- Hero Section: Editorial Asymmetry -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-end mb-32">
+<div class="lg:col-span-7">
+<span class="font-headline uppercase tracking-[0.4em] text-primary text-xs mb-4 block">Terminal Access</span>
+<h1 class="font-headline text-6xl md:text-8xl font-bold tracking-tighter leading-[0.9] mb-8">
+                    INSTANT <br/> <span class="text-primary-container">SUPPORT.</span>
+</h1>
+<p class="text-on-surface-variant text-xl max-w-xl leading-relaxed">
+                    Our technical architects are standing by to resolve your hardware queries. Experience low-latency assistance engineered for high-performance users.
+                </p>
+</div>
+<div class="lg:col-span-5 flex flex-col items-start lg:items-end">
+<div class="text-right font-headline">
+<div class="text-xs text-outline-variant tracking-widest mb-1">CURRENT UPTIME</div>
+<div class="text-4xl font-bold text-success">99.998%</div>
+</div>
+</div>
+</div>
+<!-- Instant Support CTA Grid (The Kinetic Monolith) -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-32">
+<a class="group relative overflow-hidden bg-surface-container-low p-12 flex flex-col justify-between h-[400px] border border-outline-variant/15 hover:border-primary/40 transition-all duration-500 rounded-lg" href="#">
+<div class="absolute top-0 right-0 w-64 h-64 bg-primary/5 blur-[100px] group-hover:bg-primary/20 transition-all duration-700"></div>
+<div class="relative">
+<span class="material-symbols-outlined text-5xl text-primary mb-6" data-icon="forum">forum</span>
+<h3 class="font-headline text-4xl font-bold mb-4">WHATSAPP</h3>
+<p class="text-on-surface-variant font-light tracking-wide uppercase text-sm">Direct Line to Senior Engineer</p>
+</div>
+<div class="relative flex items-center justify-between">
+<span class="text-2xl font-headline tracking-tighter">+94 77 123 4567</span>
+<div class="kinetic-gradient w-12 h-12 flex items-center justify-center rounded-sm shadow-[0_0_15px_2px_rgba(173,198,255,0.3)] transition-transform duration-300 group-hover:scale-110">
+<span class="material-symbols-outlined text-on-primary">arrow_forward</span>
+</div>
+</div>
+</a>
+<a class="group relative overflow-hidden bg-surface-container-low p-12 flex flex-col justify-between h-[400px] border border-outline-variant/15 hover:border-primary/40 transition-all duration-500 rounded-lg" href="#">
+<div class="absolute top-0 right-0 w-64 h-64 bg-primary-container/5 blur-[100px] group-hover:bg-primary-container/20 transition-all duration-700"></div>
+<div class="relative">
+<span class="material-symbols-outlined text-5xl text-primary-container mb-6" data-icon="call">call</span>
+<h3 class="font-headline text-4xl font-bold mb-4">PHONE</h3>
+<p class="text-on-surface-variant font-light tracking-wide uppercase text-sm">Global Technical Concierge</p>
+</div>
+<div class="relative flex items-center justify-between">
+<span class="text-2xl font-headline tracking-tighter">+94 37 222 4567</span>
+<div class="bg-surface-container-highest w-12 h-12 flex items-center justify-center rounded-sm border border-outline-variant/30 transition-all duration-300 group-hover:bg-primary-container group-hover:text-on-primary">
+<span class="material-symbols-outlined">arrow_forward</span>
+</div>
+</div>
+</a>
+</div>
+<!-- Form & Map Section: Bento Style -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+<!-- Minimalist Form -->
+<div class="lg:col-span-7 bg-surface-container-low p-10 md:p-16 rounded-lg">
+<h4 class="font-headline text-2xl font-bold mb-10 tracking-tight">TRANSMIT MESSAGE</h4>
+<form class="space-y-12">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+<div class="relative">
+<input class="w-full bg-transparent border-t-0 border-x-0 border-b border-outline-variant/30 focus:ring-0 focus:border-primary text-on-surface placeholder:text-outline-variant/50 font-headline uppercase tracking-widest text-xs py-4 transition-all" placeholder="IDENTITY" type="text"/>
+</div>
+<div class="relative">
+<input class="w-full bg-transparent border-t-0 border-x-0 border-b border-outline-variant/30 focus:ring-0 focus:border-primary text-on-surface placeholder:text-outline-variant/50 font-headline uppercase tracking-widest text-xs py-4 transition-all" placeholder="ENCRYPTION EMAIL" type="email"/>
+</div>
+</div>
+<div class="relative">
+<textarea class="w-full bg-transparent border-t-0 border-x-0 border-b border-outline-variant/30 focus:ring-0 focus:border-primary text-on-surface placeholder:text-outline-variant/50 font-headline uppercase tracking-widest text-xs py-4 transition-all resize-none" placeholder="MESSAGE PAYLOAD" rows="4"></textarea>
+</div>
+<button class="kinetic-gradient px-12 py-5 font-headline font-bold uppercase tracking-[0.2em] text-on-primary text-sm glow-hover transition-all duration-300 flex items-center space-x-3">
+<span>INITIATE SEND</span>
+<span class="material-symbols-outlined text-lg">send</span>
+</button>
+</form>
+</div>
+<!-- Visual Asset / Location -->
+<div class="lg:col-span-5 flex flex-col gap-8">
+<div class="h-1/2 relative overflow-hidden rounded-lg">
+<img class="w-full h-full object-cover grayscale opacity-60 hover:grayscale-0 transition-all duration-700" data-alt="Close-up of futuristic high-end computer hardware components with blue glowing LEDs and sleek dark metallic textures" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDvwGBFPOsZXweOiNZlZea6bIKmHAekjfJ-Mvg8w2uqcaXM3eBjmXcnLOWAi75m0b6VLj84P8REYqvUge0OTGVJNvTLerNnADQqXMlkug1YZnu75TOblljnpSIamqXDya17PROMFGe3nYdTtTuBTg9z4Etx8ooms68j4QMbua1mBeRJwFbwRqE1AJYUcntUG5syxpp1aKp8ffiy64YI7vbERjadU3diUB4AyPWWJe6MRiF7xsBWq6LRP2Sx9zAO1LA9AjJNUpEALR79"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface to-transparent opacity-80"></div>
+<div class="absolute bottom-6 left-6">
+<div class="text-[10px] text-primary tracking-[0.5em] mb-1 font-headline">ASSET_ID</div>
+<div class="text-xs text-outline-variant font-mono">NEX-CORE-8821X</div>
+</div>
+</div>
+<div class="h-1/2 bg-surface-container-highest p-8 rounded-lg flex flex-col justify-between border border-outline-variant/10">
+<div>
+<h5 class="font-headline font-bold text-lg mb-4 tracking-tight">HEADQUARTERS</h5>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-4">
+                            No. 42 Negombo Rd,<br/>
+                            Kurunegala, Sri Lanka.
+                        </p>
+</div>
+<div class="w-full h-32 rounded bg-surface border border-outline-variant/20 overflow-hidden">
+<div class="w-full h-full grayscale opacity-40 hover:opacity-100 transition-opacity duration-500" data-location="Kurunegala, Sri Lanka" style="">
+<!-- Placeholder for map visual -->
+<div class="w-full h-full flex items-center justify-center bg-[#1a2133]">
+<span class="material-symbols-outlined text-primary-container text-4xl" data-icon="location_on">location_on</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-[#151b2d] w-full pt-16 pb-8 mt-20">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 px-12 max-w-screen-2xl mx-auto font-['Inter'] text-sm uppercase tracking-widest">
+<div>
+<div class="font-['Space_Grotesk'] font-black text-[#adc6ff] text-2xl mb-6">NEX</div>
+<p class="text-[#c2c6d6] normal-case tracking-normal">Engineering the next generation of computational monoliths.</p>
+</div>
+<div class="flex flex-col space-y-4">
+<span class="text-[#adc6ff] font-bold">Location</span>
+<span class="text-[#c2c6d6] opacity-80 hover:opacity-100 transition-colors">No. 42 Negombo Rd, Kurunegala</span>
+<span class="text-[#c2c6d6] opacity-80 hover:opacity-100 transition-colors">+94 37 222 4567</span>
+</div>
+<div class="flex flex-col space-y-4">
+<span class="text-[#adc6ff] font-bold">Legal</span>
+<a class="text-[#c2c6d6] opacity-80 hover:opacity-100 transition-colors" href="#">Terms of Service</a>
+<a class="text-[#c2c6d6] opacity-80 hover:opacity-100 transition-colors" href="#">Privacy Policy</a>
+</div>
+<div class="flex flex-col space-y-4">
+<span class="text-[#adc6ff] font-bold">Support</span>
+<a class="text-[#c2c6d6] opacity-80 hover:opacity-100 transition-colors" href="#">Support Terminal</a>
+<div class="flex space-x-4 pt-4">
+<span class="material-symbols-outlined text-[#adc6ff]">terminal</span>
+<span class="material-symbols-outlined text-[#adc6ff]">memory</span>
+<span class="material-symbols-outlined text-[#adc6ff]">h_mobiledata</span>
+</div>
+</div>
+</div>
+<div class="max-w-screen-2xl mx-auto px-12 mt-16 pt-8 border-t border-outline-variant/10 text-[10px] text-outline-variant text-center md:text-left">
+            © 2024 NEX COMPUTERS. ENGINEERED IN KURUNEGALA, SRI LANKA.
+        </div>
+</footer>
+</body></html>

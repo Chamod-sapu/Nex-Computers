@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Wishlist &amp; Build Terminals | NEX</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-high": "#23293c",
+                        "surface-container-lowest": "#070d1f",
+                        "on-primary": "#002e6a",
+                        "primary-fixed-dim": "#adc6ff",
+                        "on-surface": "#dce1fb",
+                        "primary-fixed": "#d8e2ff",
+                        "on-primary-fixed": "#001a42",
+                        "tertiary-container": "#ff5545",
+                        "surface-variant": "#2e3447",
+                        "on-error-container": "#ffdad6",
+                        "surface": "#0c1324",
+                        "outline": "#8c909f",
+                        "surface-container-low": "#151b2d",
+                        "surface-container-highest": "#2e3447",
+                        "on-secondary-fixed": "#0a1a3c",
+                        "error": "#ffb4ab",
+                        "tertiary": "#ffb4a9",
+                        "primary-container": "#4d8eff",
+                        "on-tertiary-fixed": "#410001",
+                        "surface-bright": "#33394c",
+                        "on-tertiary-container": "#5c0002",
+                        "on-secondary-container": "#a6b4de",
+                        "on-secondary-fixed-variant": "#38466a",
+                        "inverse-on-surface": "#2a3043",
+                        "secondary": "#b7c6f1",
+                        "inverse-surface": "#dce1fb",
+                        "on-error": "#690005",
+                        "on-secondary": "#212f52",
+                        "on-background": "#dce1fb",
+                        "primary": "#adc6ff",
+                        "outline-variant": "#424754",
+                        "on-tertiary-fixed-variant": "#930005",
+                        "on-surface-variant": "#c2c6d6",
+                        "secondary-fixed-dim": "#b7c6f1",
+                        "on-tertiary": "#690002",
+                        "surface-dim": "#0c1324",
+                        "surface-container": "#191f31",
+                        "secondary-fixed": "#dae2ff",
+                        "background": "#0c1324",
+                        "inverse-primary": "#005ac2",
+                        "secondary-container": "#38466a",
+                        "surface-tint": "#adc6ff",
+                        "error-container": "#93000a",
+                        "tertiary-fixed-dim": "#ffb4a9",
+                        "tertiary-fixed": "#ffdad5",
+                        "on-primary-container": "#00285d",
+                        "on-primary-fixed-variant": "#004395"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Space Grotesk"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-panel {
+            background: rgba(46, 52, 71, 0.6);
+            backdrop-filter: blur(20px);
+        }
+        .glow-pulse:hover {
+            box-shadow: 0 0 15px 2px rgba(173, 198, 255, 0.3);
+        }
+        .kinetic-gradient {
+            background: linear-gradient(45deg, #adc6ff, #4d8eff);
+        }
+        .tonal-transition {
+            background: radial-gradient(circle at 50% 50%, rgba(77, 142, 255, 0.05) 0%, transparent 70%);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary/30">
+<!-- Top Navigation -->
+<nav class="fixed top-0 w-full z-50 bg-[#0c1324]/60 backdrop-blur-xl shadow-[0_0_15px_2px_rgba(173,198,255,0.1)]">
+<div class="flex justify-between items-center w-full px-8 h-20 max-w-screen-2xl mx-auto">
+<div class="text-2xl font-bold tracking-tighter text-[#adc6ff] font-['Space_Grotesk']">NEX</div>
+<div class="hidden md:flex items-center gap-8 font-['Space_Grotesk'] tracking-tight">
+<a class="text-[#c2c6d6] hover:text-[#adc6ff] transition-colors" href="#">Processors</a>
+<a class="text-[#c2c6d6] hover:text-[#adc6ff] transition-colors" href="#">Graphics</a>
+<a class="text-[#c2c6d6] hover:text-[#adc6ff] transition-colors" href="#">Storage</a>
+<a class="text-[#c2c6d6] hover:text-[#adc6ff] transition-colors" href="#">Cooling</a>
+<a class="text-[#c2c6d6] hover:text-[#adc6ff] transition-colors" href="#">Peripherals</a>
+<a class="text-[#c2c6d6] hover:text-[#adc6ff] transition-colors" href="#">Workstations</a>
+</div>
+<div class="flex items-center gap-6">
+<button class="p-2 hover:bg-[#2e3447]/40 transition-all duration-300 rounded-lg text-[#adc6ff] scale-95 active:scale-90 transition-transform">
+<span class="material-symbols-outlined" data-icon="shopping_cart">shopping_cart</span>
+</button>
+<button class="p-2 hover:bg-[#2e3447]/40 transition-all duration-300 rounded-lg text-[#adc6ff] scale-95 active:scale-90 transition-transform">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+</button>
+</div>
+</div>
+</nav>
+<main class="pt-32 pb-24 px-8 max-w-screen-2xl mx-auto min-h-screen tonal-transition">
+<!-- Header & Title Segment -->
+<header class="mb-20 flex flex-col md:flex-row md:items-end justify-between gap-8">
+<div class="space-y-4">
+<div class="flex items-center gap-2">
+<span class="h-[2px] w-8 bg-primary"></span>
+<span class="text-primary font-headline text-sm uppercase tracking-[0.3em]">Operational Cache</span>
+</div>
+<h1 class="text-6xl md:text-8xl font-headline font-bold tracking-tighter text-on-surface">BUILD<br/><span class="text-primary">TERMINALS</span></h1>
+</div>
+<div class="flex gap-4">
+<button class="px-8 py-4 bg-surface-container-highest border border-outline-variant/15 hover:border-primary/50 transition-all font-headline text-sm uppercase tracking-widest flex items-center gap-3">
+<span class="material-symbols-outlined text-sm" data-icon="add">add</span>
+                    Initialize New Build
+                </button>
+</div>
+</header>
+<!-- Bento Grid Layout for Build Lists -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+<!-- Active Build: The Kinetic Monolith (Feature) -->
+<div class="md:col-span-8 group relative overflow-hidden bg-surface-container-low p-8 border-l-4 border-primary shadow-2xl">
+<div class="absolute top-0 right-0 p-8 opacity-10 group-hover:opacity-20 transition-opacity">
+<span class="material-symbols-outlined text-9xl" data-icon="settings_input_component">settings_input_component</span>
+</div>
+<div class="relative z-10 flex flex-col h-full justify-between gap-12">
+<div>
+<div class="flex items-center gap-4 mb-2">
+<span class="px-2 py-0.5 bg-primary/10 text-primary text-[10px] tracking-widest uppercase font-bold">Priority Build</span>
+<span class="text-on-surface-variant text-xs font-mono">ID: NX-992-ALPHA</span>
+</div>
+<h2 class="text-4xl font-headline font-bold mb-4">Deep Learning Workstation</h2>
+<p class="text-on-surface-variant max-w-md text-sm leading-relaxed">Configured for massive parallel processing and neural network architecture development. Engineered for 99.9% uptime under peak thermal loads.</p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+<div class="p-4 bg-surface-container-highest/40 border border-outline-variant/5">
+<span class="block text-[10px] text-on-surface-variant uppercase tracking-widest mb-1">Status</span>
+<span class="text-primary font-bold">READY</span>
+</div>
+<div class="p-4 bg-surface-container-highest/40 border border-outline-variant/5">
+<span class="block text-[10px] text-on-surface-variant uppercase tracking-widest mb-1">Items</span>
+<span class="text-on-surface font-bold">08 UNITS</span>
+</div>
+<div class="p-4 bg-surface-container-highest/40 border border-outline-variant/5">
+<span class="block text-[10px] text-on-surface-variant uppercase tracking-widest mb-1">Cost Est.</span>
+<span class="text-on-surface font-bold">$12,450.00</span>
+</div>
+<button class="kinetic-gradient p-4 flex items-center justify-center glow-pulse transition-all">
+<span class="material-symbols-outlined" data-icon="bolt" data-weight="fill" style="font-variation-settings: 'FILL' 1;">bolt</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Gaming Setup Build (Secondary) -->
+<div class="md:col-span-4 bg-surface-container-low p-8 border-t-4 border-secondary/30 flex flex-col justify-between hover:bg-surface-container-high transition-colors group">
+<div>
+<div class="flex justify-between items-start mb-8">
+<span class="material-symbols-outlined text-secondary" data-icon="sports_esports">sports_esports</span>
+<span class="text-xs font-mono text-on-surface-variant">LVL: ULTRA</span>
+</div>
+<h2 class="text-2xl font-headline font-bold mb-2">4K Streamer Rig</h2>
+<p class="text-on-surface-variant text-xs leading-relaxed">Optimized for high-refresh gaming and concurrent encoding.</p>
+</div>
+<div class="mt-8 flex items-center justify-between">
+<span class="text-secondary font-bold">$4,890.00</span>
+<button class="text-primary-fixed-dim uppercase text-[10px] tracking-widest font-bold flex items-center gap-2 hover:gap-4 transition-all">
+                        ACCESS FILES <span class="material-symbols-outlined text-xs" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Item Grid: Components in Lists -->
+<div class="md:col-span-12 mt-12">
+<div class="flex items-center justify-between mb-8">
+<h3 class="text-xl font-headline font-bold flex items-center gap-3">
+<span class="w-1.5 h-1.5 bg-primary rounded-full"></span>
+                        CACHED COMPONENTS
+                    </h3>
+<div class="flex items-center gap-4 bg-surface-container-low p-1 rounded-sm">
+<button class="px-4 py-1.5 bg-surface-container-highest text-primary text-xs font-bold">ALL</button>
+<button class="px-4 py-1.5 text-on-surface-variant text-xs font-bold hover:text-on-surface">WORKSTATION</button>
+<button class="px-4 py-1.5 text-on-surface-variant text-xs font-bold hover:text-on-surface">GAMING</button>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-0.5 bg-outline-variant/10">
+<!-- Component Card 1 -->
+<div class="bg-surface group">
+<div class="relative aspect-square overflow-hidden bg-surface-container-low">
+<img alt="high performance computer graphics card with glowing led lights in a dark futuristic studio setting" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700 scale-105 group-hover:scale-110" data-alt="high performance computer graphics card with glowing led lights in a dark futuristic studio setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuANZCtV8ZTTZ2hSQJXHA2hcjuENQPXWY9kVVdgCP-0-X-L7DbdTMG0RmAwSMwT-bZacT-OpB_P9-sj4hlw68Rtb2ihDislEMCaQdmEzOZhRzbsLVLlDd_1n8PviVSNcPKLbZeYteARC510dXJrFmd0w8u7IQxhwvc8DIGQ8_seyoVF8K7-SbSgm3fFfPxRh93wOiaLoH-K4ozQBA0xvbJ4ngnWfEsEi0LrDq4AV9RPVaQh8O6ydxpW2cVAX3HBpaC2-MO1p96pS6ucA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface to-transparent opacity-60"></div>
+<button class="absolute top-4 right-4 bg-surface/80 p-2 text-on-surface backdrop-blur-md opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined" data-icon="close">close</span>
+</button>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-2">
+<span class="text-[10px] tracking-tighter text-on-surface-variant font-mono">GPU-8800-XT</span>
+<span class="text-success text-[10px] font-bold">IN STOCK</span>
+</div>
+<h4 class="font-headline font-bold text-lg mb-4">NEX TITAN GPU v4</h4>
+<div class="flex items-center justify-between">
+<span class="text-primary font-bold">$1,899</span>
+<div class="flex gap-2">
+<button class="p-2 border border-outline-variant/20 hover:bg-surface-container-highest transition-colors">
+<span class="material-symbols-outlined text-sm" data-icon="drive_file_move">drive_file_move</span>
+</button>
+<button class="p-2 bg-primary text-on-primary hover:brightness-110 transition-all">
+<span class="material-symbols-outlined text-sm" data-icon="add_shopping_cart">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Component Card 2 -->
+<div class="bg-surface group">
+<div class="relative aspect-square overflow-hidden bg-surface-container-low">
+<img alt="mechanical computer keyboard with custom high end keycaps and ambient blue backlight" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700 scale-105 group-hover:scale-110" data-alt="mechanical computer keyboard with custom high end keycaps and ambient blue backlight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBERBb9sjWupa6mxBG0WBia_JZamebVHMM23BEh93nf8ilet5k9FogUneCels5CdJzY_bENDsD64MoG77zBQEpQbQQ3WzSXk1iBAOvRNtdft1QMquycgJaCcw0KMTdlHA2w78ZOOaYANQ1zzZSxKjaal7k0f5PNsLz_A3qpxy3f__vAoQ-SOLNr1156nTa6_a809_3Pn22QWVSLTtURq91pQJcMOvzNvADaZ2Dj4IAQM28mC_HqlQpEcGxuOuhXXo3N7EO84JvBkOQE"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface to-transparent opacity-60"></div>
+<button class="absolute top-4 right-4 bg-surface/80 p-2 text-on-surface backdrop-blur-md opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined" data-icon="close">close</span>
+</button>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-2">
+<span class="text-[10px] tracking-tighter text-on-surface-variant font-mono">KB-OP-01</span>
+<span class="text-tertiary text-[10px] font-bold">LOW STOCK</span>
+</div>
+<h4 class="font-headline font-bold text-lg mb-4">SYNAPSE OPTICAL</h4>
+<div class="flex items-center justify-between">
+<span class="text-primary font-bold">$249</span>
+<div class="flex gap-2">
+<button class="p-2 border border-outline-variant/20 hover:bg-surface-container-highest transition-colors">
+<span class="material-symbols-outlined text-sm" data-icon="drive_file_move">drive_file_move</span>
+</button>
+<button class="p-2 bg-primary text-on-primary hover:brightness-110 transition-all">
+<span class="material-symbols-outlined text-sm" data-icon="add_shopping_cart">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Component Card 3 -->
+<div class="bg-surface group">
+<div class="relative aspect-square overflow-hidden bg-surface-container-low">
+<img alt="professional high resolution monitor displaying abstract dark liquid gradients on a sleek desk" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700 scale-105 group-hover:scale-110" data-alt="professional high resolution monitor displaying abstract dark liquid gradients on a sleek desk" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCj2D5OxkgaOaDX-_Y74QOKB3WXVU_AfOxeY6SQHkhLyD8qW7Q3PsCnIO7Dkrh64giZzHBi1YIBf5ZpPwRiYrzbSDrlDJO_J3cOn-utnSFZTwf3JLbjdajE9Zgz6_cx3f-LPIITrLIup7vyCBd6IoTVm8jvZCDchgTUW-T1FkRrXLE_3y6RwNrRlWJMSMy7N8Cyua4jpObgneSf72EwHiK2ImCiuUQ12PPhysKiRRL-TUH8iC0koEyVi_YgyWL3shUVGZ4Mrirq9TFA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface to-transparent opacity-60"></div>
+<button class="absolute top-4 right-4 bg-surface/80 p-2 text-on-surface backdrop-blur-md opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined" data-icon="close">close</span>
+</button>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-2">
+<span class="text-[10px] tracking-tighter text-on-surface-variant font-mono">MON-8K-PRO</span>
+<span class="text-success text-[10px] font-bold">IN STOCK</span>
+</div>
+<h4 class="font-headline font-bold text-lg mb-4">PRO-VIEW 32" 8K</h4>
+<div class="flex items-center justify-between">
+<span class="text-primary font-bold">$3,200</span>
+<div class="flex gap-2">
+<button class="p-2 border border-outline-variant/20 hover:bg-surface-container-highest transition-colors">
+<span class="material-symbols-outlined text-sm" data-icon="drive_file_move">drive_file_move</span>
+</button>
+<button class="p-2 bg-primary text-on-primary hover:brightness-110 transition-all">
+<span class="material-symbols-outlined text-sm" data-icon="add_shopping_cart">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Component Card 4 (Empty State / Placeholder) -->
+<div class="bg-surface group border border-dashed border-outline-variant/30 flex flex-col items-center justify-center p-8 text-center hover:bg-surface-container-low transition-colors">
+<span class="material-symbols-outlined text-4xl text-outline-variant mb-4" data-icon="add_circle">add_circle</span>
+<p class="font-headline font-bold text-on-surface-variant text-sm tracking-widest">ADD ITEM TO CACHE</p>
+</div>
+</div>
+</div>
+<!-- Analytics Sidebar Style Panel -->
+<div class="md:col-span-12 mt-12 glass-panel p-12 border border-outline-variant/10">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-16">
+<div class="space-y-6">
+<h5 class="text-xs tracking-[0.4em] text-primary uppercase font-bold">Global Summary</h5>
+<div class="flex flex-col gap-2">
+<div class="flex justify-between border-b border-outline-variant/10 pb-2">
+<span class="text-on-surface-variant text-sm">Total Potential Assets</span>
+<span class="font-bold font-headline">$18,450.00</span>
+</div>
+<div class="flex justify-between border-b border-outline-variant/10 pb-2">
+<span class="text-on-surface-variant text-sm">Active Builds</span>
+<span class="font-bold font-headline">03</span>
+</div>
+</div>
+</div>
+<div class="md:col-span-2 flex flex-col justify-center">
+<p class="text-on-surface-variant italic text-sm max-w-2xl mb-8">"Every component added to your NEX build terminal undergoes simulated compatibility analysis in real-time. Finalize your specifications to unlock procurement phase."</p>
+<div class="flex gap-4">
+<button class="px-10 py-5 kinetic-gradient font-headline font-black text-sm tracking-[0.2em] uppercase hover:scale-105 active:scale-95 transition-all text-on-primary shadow-[0_0_20px_rgba(173,198,255,0.4)]">
+                                PROCUREMENT PHASE
+                            </button>
+<button class="px-10 py-5 border border-outline font-headline text-sm tracking-[0.2em] uppercase hover:bg-on-surface/5 transition-all">
+                                EXPORT SPECS (PDF)
+                            </button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-[#151b2d] w-full pt-16 pb-8 border-t border-outline-variant/5">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 px-12 max-w-screen-2xl mx-auto">
+<div class="space-y-4">
+<div class="font-['Space_Grotesk'] font-black text-[#adc6ff] text-2xl">NEX</div>
+<p class="font-['Inter'] text-sm text-[#c2c6d6] leading-relaxed opacity-60">High performance computational hardware engineered for the next era of digital creation.</p>
+</div>
+<div class="space-y-4">
+<h6 class="font-['Inter'] text-sm uppercase tracking-widest text-[#adc6ff]">Terminal Locations</h6>
+<p class="font-['Inter'] text-sm text-[#c2c6d6]">No. 42 Negombo Rd, Kurunegala</p>
+<p class="font-['Inter'] text-sm text-[#c2c6d6]">+94 37 222 4567</p>
+</div>
+<div class="space-y-4">
+<h6 class="font-['Inter'] text-sm uppercase tracking-widest text-[#adc6ff]">Nexus Protocol</h6>
+<ul class="space-y-2">
+<li><a class="font-['Inter'] text-sm text-[#c2c6d6] hover:text-[#adc6ff] transition-colors" href="#">Terms of Service</a></li>
+<li><a class="font-['Inter'] text-sm text-[#c2c6d6] hover:text-[#adc6ff] transition-colors" href="#">Privacy Policy</a></li>
+<li><a class="font-['Inter'] text-sm text-[#c2c6d6] hover:text-[#adc6ff] transition-colors" href="#">Support Terminal</a></li>
+</ul>
+</div>
+<div class="space-y-4">
+<h6 class="font-['Inter'] text-sm uppercase tracking-widest text-[#adc6ff]">Signal Update</h6>
+<div class="flex">
+<input class="bg-surface border-none text-xs focus:ring-1 focus:ring-primary w-full text-on-surface" placeholder="ENTER FREQUENCY" type="email"/>
+<button class="bg-primary px-4 text-on-primary">
+<span class="material-symbols-outlined" data-icon="send">send</span>
+</button>
+</div>
+</div>
+</div>
+<div class="mt-16 px-12 max-w-screen-2xl mx-auto border-t border-outline-variant/10 pt-8">
+<p class="font-['Inter'] text-[10px] uppercase tracking-widest text-[#c2c6d6] opacity-40">© 2024 NEX COMPUTERS. ENGINEERED IN KURUNEGALA, SRI LANKA.</p>
+</div>
+</footer>
+</body></html>

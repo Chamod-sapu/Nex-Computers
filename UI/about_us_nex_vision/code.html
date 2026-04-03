@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>About Us | NEX COMPUTERS</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+                  "surface-container-high": "#23293c",
+                  "surface-container-lowest": "#070d1f",
+                  "on-primary": "#002e6a",
+                  "primary-fixed-dim": "#adc6ff",
+                  "on-surface": "#dce1fb",
+                  "primary-fixed": "#d8e2ff",
+                  "on-primary-fixed": "#001a42",
+                  "tertiary-container": "#ff5545",
+                  "surface-variant": "#2e3447",
+                  "on-error-container": "#ffdad6",
+                  "surface": "#0c1324",
+                  "outline": "#8c909f",
+                  "surface-container-low": "#151b2d",
+                  "surface-container-highest": "#2e3447",
+                  "on-secondary-fixed": "#0a1a3c",
+                  "error": "#ffb4ab",
+                  "tertiary": "#ffb4a9",
+                  "primary-container": "#4d8eff",
+                  "on-tertiary-fixed": "#410001",
+                  "surface-bright": "#33394c",
+                  "on-tertiary-container": "#5c0002",
+                  "on-secondary-container": "#a6b4de",
+                  "on-secondary-fixed-variant": "#38466a",
+                  "inverse-on-surface": "#2a3043",
+                  "secondary": "#b7c6f1",
+                  "inverse-surface": "#dce1fb",
+                  "on-error": "#690005",
+                  "on-secondary": "#212f52",
+                  "on-background": "#dce1fb",
+                  "primary": "#adc6ff",
+                  "outline-variant": "#424754",
+                  "on-tertiary-fixed-variant": "#930005",
+                  "on-surface-variant": "#c2c6d6",
+                  "secondary-fixed-dim": "#b7c6f1",
+                  "on-tertiary": "#690002",
+                  "surface-dim": "#0c1324",
+                  "surface-container": "#191f31",
+                  "secondary-fixed": "#dae2ff",
+                  "background": "#0c1324",
+                  "inverse-primary": "#005ac2",
+                  "secondary-container": "#38466a",
+                  "surface-tint": "#adc6ff",
+                  "error-container": "#93000a",
+                  "tertiary-fixed-dim": "#ffb4a9",
+                  "tertiary-fixed": "#ffdad5",
+                  "on-primary-container": "#00285d",
+                  "on-primary-fixed-variant": "#004395"
+          },
+          "borderRadius": {
+                  "DEFAULT": "0.125rem",
+                  "lg": "0.25rem",
+                  "xl": "0.5rem",
+                  "full": "0.75rem"
+          },
+          "fontFamily": {
+                  "headline": ["Space Grotesk"],
+                  "body": ["Inter"],
+                  "label": ["Inter"]
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    .glass-nav {
+      background: rgba(12, 19, 36, 0.6);
+      backdrop-filter: blur(20px);
+    }
+    .glow-pulse {
+      box-shadow: 0 0 15px 2px rgba(173, 198, 255, 0.3);
+    }
+    .tonal-transition {
+      background: linear-gradient(to bottom, #0c1324, #151b2d);
+    }
+    .kinetic-gradient {
+      background: linear-gradient(45deg, #adc6ff 0%, #4d8eff 100%);
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body overflow-x-hidden selection:bg-primary-container selection:text-on-primary-container">
+<!-- Top Navigation Shell -->
+<nav class="fixed top-0 w-full z-50 glass-nav shadow-[0_0_15px_2px_rgba(173,198,255,0.1)]">
+<div class="flex justify-between items-center w-full px-8 h-20 max-w-screen-2xl mx-auto">
+<div class="text-2xl font-headline font-bold tracking-tighter text-primary">NEX</div>
+<div class="hidden md:flex items-center space-x-10 font-headline tracking-tight">
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Processors</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Graphics</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Storage</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Cooling</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Peripherals</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Workstations</a>
+</div>
+<div class="flex items-center space-x-6">
+<button class="material-symbols-outlined text-primary hover:bg-surface-variant/40 p-2 rounded transition-all scale-95 active:scale-90">shopping_cart</button>
+<button class="material-symbols-outlined text-primary hover:bg-surface-variant/40 p-2 rounded transition-all scale-95 active:scale-90">person</button>
+</div>
+</div>
+</nav>
+<main class="relative pt-20">
+<!-- Hero Section: The Kinetic Monolith -->
+<section class="relative min-h-screen flex items-center px-8 md:px-24 overflow-hidden">
+<!-- Background Ambient Glow -->
+<div class="absolute top-1/4 right-0 w-[600px] h-[600px] bg-primary-container opacity-5 blur-[120px] rounded-full"></div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8 w-full max-w-screen-2xl mx-auto z-10">
+<div class="md:col-span-8 flex flex-col justify-center">
+<span class="font-headline text-sm uppercase tracking-[0.4em] text-primary mb-6">Established 2024</span>
+<h1 class="font-headline text-6xl md:text-9xl font-extrabold tracking-tighter leading-[0.9] mb-8 text-on-surface">
+            KINETIC<br/>MONOLITH.
+          </h1>
+<p class="max-w-xl text-lg md:text-xl text-on-surface-variant leading-relaxed">
+            NEX is not a store. It is a technological terminal dedicated to the precision engineering of performance hardware in Sri Lanka.
+          </p>
+</div>
+<div class="md:col-span-4 relative flex items-center justify-center">
+<div class="absolute inset-0 bg-gradient-to-tr from-primary/10 to-transparent blur-3xl"></div>
+<div class="w-full aspect-square bg-surface-container-highest/60 backdrop-blur-xl border border-outline-variant/15 p-8 flex items-center justify-center glow-pulse rounded-lg">
+<img class="w-full h-full object-cover grayscale brightness-75 contrast-125 rounded-sm shadow-2xl" data-alt="Ultra high-end liquid cooled PC build with glowing blue accents and metallic hardware textures in a dark room" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDIQUPPVwnKYrt8EY4znMkhoXjRBstaEz5Y_DYBUBB9jNKFOwxcPm0tTisWZr33P6RH4t9HNevA_eCKeflLKyH8b4A1h06bt5jxULe2e4TtVj4ccCazWB2MTVMXjv1l8hoxGTPJDH0AbJ8MngruFR4U4ZIMuok47BFPrl9MLgM7x_kJH6NfY6HhU5ExCBNcbCViXTOE1nJQ6LYGQDnaz4GokSKrYxf-zMGpwuscNLAG_0bSK1KIzm_sLax9mB3Mr_SnCz8kXcoZJZpC"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Vision Section: Bento Grid -->
+<section class="py-32 px-8 md:px-24 bg-surface-container-low">
+<div class="max-w-screen-2xl mx-auto">
+<div class="mb-20">
+<h2 class="font-headline text-4xl md:text-5xl font-bold tracking-tight mb-4">THE NEX VISION</h2>
+<div class="h-1 w-24 bg-primary glow-pulse"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 md:grid-rows-2 gap-4 h-auto md:h-[800px]">
+<!-- Card 1: Local Engineering -->
+<div class="md:col-span-2 md:row-span-1 bg-surface-container-highest p-12 relative overflow-hidden group">
+<div class="z-10 relative">
+<span class="text-primary font-headline font-bold text-5xl opacity-20 mb-4 block">01</span>
+<h3 class="font-headline text-2xl font-bold mb-4">KURUNEGALA ORIGIN</h3>
+<p class="text-on-surface-variant leading-relaxed max-w-sm">
+                Engineered in the heart of Kurunegala, we bridge the gap between global performance standards and local innovation.
+              </p>
+</div>
+<div class="absolute -bottom-10 -right-10 opacity-5 group-hover:opacity-10 transition-opacity">
+<span class="material-symbols-outlined text-[200px]" style="font-variation-settings: 'FILL' 1;">precision_manufacturing</span>
+</div>
+</div>
+<!-- Card 2: Performance Image -->
+<div class="md:col-span-2 md:row-span-2 relative overflow-hidden">
+<img class="absolute inset-0 w-full h-full object-cover scale-110 grayscale hover:grayscale-0 transition-all duration-700" data-alt="Macro photography of a high-tech processor circuit board with electrical current lighting and futuristic aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDNGtjNXTrrM57fsln0oFeW3MZDPyyRNlAX594JUzf7el1scG1rnRt9yk3gMRMAq-DQdaIjcLLHy1nIhQMqFY8iQX0vHej4GMleAwJh9OKk8XInrcRCFhjk9e7aCHRhtrGV5yDiszl1vQeM0ce9wp3HMAK3XgxKpN0Vegv3TnKy3BQeG5gRvrbOcDCN9QqKYwDBzF4tPNY0pNU57regx-sRTJe6MQdymsKvFKayzv9vdIxVtXLOaEwkwVyW6oQvt3-tcbszHlsVFfaF"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface to-transparent opacity-60"></div>
+<div class="absolute bottom-12 left-12">
+<p class="font-headline text-sm tracking-widest text-primary mb-2">OPERATING SYSTEM</p>
+<h3 class="text-4xl font-headline font-bold text-on-surface">SILICON ARCHITECTURE</h3>
+</div>
+</div>
+<!-- Card 3: Community -->
+<div class="md:col-span-1 md:row-span-1 bg-surface-container-highest p-8 border border-outline-variant/10">
+<span class="material-symbols-outlined text-primary mb-6" style="font-variation-settings: 'FILL' 1;">terminal</span>
+<h3 class="font-headline text-xl font-bold mb-4">DEVELOPER FIRST</h3>
+<p class="text-on-surface-variant text-sm">Providing the terminals required for Sri Lanka's next generation of software architects.</p>
+</div>
+<!-- Card 4: Support -->
+<div class="md:col-span-1 md:row-span-1 bg-primary text-on-primary p-8 flex flex-col justify-between">
+<h3 class="font-headline text-xl font-bold">24/7 SUPPORT TERMINAL</h3>
+<div class="flex items-center gap-2">
+<span class="text-xs font-bold uppercase tracking-widest">Active Link</span>
+<div class="w-2 h-2 rounded-full bg-on-primary animate-pulse"></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Core Philosophy: Asymmetric Layout -->
+<section class="py-40 px-8 md:px-24 bg-surface relative overflow-hidden">
+<div class="max-w-screen-2xl mx-auto flex flex-col md:flex-row gap-20 items-center">
+<div class="w-full md:w-1/2 relative">
+<div class="absolute -top-20 -left-20 text-primary-container opacity-5 font-headline text-[300px] leading-none select-none">FUTURE</div>
+<div class="relative z-10 border-l-4 border-primary pl-8 md:pl-16">
+<h2 class="font-headline text-5xl md:text-7xl font-black mb-12 tracking-tighter">REDESIGNING THE CORE.</h2>
+<div class="space-y-12">
+<div>
+<h4 class="font-headline text-primary font-bold text-lg mb-2">01. ETHICAL HARDWARE</h4>
+<p class="text-on-surface-variant">We source and assemble components with a focus on longevity, reducing electronic waste through modular upgrades.</p>
+</div>
+<div>
+<h4 class="font-headline text-primary font-bold text-lg mb-2">02. THERMAL SUPREMACY</h4>
+<p class="text-on-surface-variant">In the tropical climate of Sri Lanka, cooling isn't an option—it's the foundation. Our liquid loops are engineered for the heat.</p>
+</div>
+<div>
+<h4 class="font-headline text-primary font-bold text-lg mb-2">03. CULTURAL SYNERGY</h4>
+<p class="text-on-surface-variant">Each NEX build reflects the vibrant spirit of Kurunegala—bold, resilient, and unapologetically modern.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="w-full md:w-1/2">
+<div class="grid grid-cols-2 gap-4">
+<div class="aspect-[3/4] bg-surface-container-high overflow-hidden rounded-sm">
+<img class="w-full h-full object-cover grayscale opacity-80" data-alt="Portrait of a young tech professional with dramatic blue rim lighting, looking thoughtfully into the distance" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDcfkt8LDP0AdpJxV0CZ2MImLjdgVe5h0CIH8qwKMGzxkSD9jdq0qZzR2jKZ35_ysMdCjezvpGyVSX6Xc6WX_yZfQEWtF62u3qXmWH2Bm9wbv_5bbwrnnodkcnES-l9hsyH0G_2VYBtLZLSLeGRXNnmN75IuD6jhqcqQP8-vKRXe3RdY56dtv5Dlx8F8ePfN7MIC-FmmLI0rsC_b3YLM8opZdpFs6HP4QmPWZPytxogJbGslco4kTIttuQPkSuu-9j7hgFeXWP2m0ez"/>
+</div>
+<div class="aspect-[3/4] bg-surface-container-high overflow-hidden rounded-sm mt-12">
+<img class="w-full h-full object-cover grayscale opacity-80" data-alt="Close-up of a high-performance laptop display showing complex code with vibrant blue and neon highlights" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBowCSJYg5j3z96j80zU36_aA7KXmDTTO4_o8lswfzVdsLMx7ITpQABjBp3AEplOL21kHEu9VQzeF-vPbUPKTahX-0XTaVtfXngOBpXcJv-b5b24oKV3aKTXkabmzSdBxTK9pYNJj3yVK0CcVnjpKax2h0neLv-Ct6strfjmmBWTt3SFsRR6e_vEZPf16SdqEgFN-2Qo6bqt3gCwYqVekt3dWLYe5rLnSt3oQ8f5lnrgsVadMtfD4iqKnk5NKSCj_FOHAKsJ8X_RfWh"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Map/Location Section -->
+<section class="py-32 px-8 bg-surface-container-low flex flex-col items-center justify-center text-center">
+<div class="max-w-4xl mx-auto">
+<span class="material-symbols-outlined text-primary text-6xl mb-8" style="font-variation-settings: 'FILL' 1;">location_on</span>
+<h2 class="font-headline text-4xl md:text-6xl font-bold mb-6">VISIT THE TERMINAL</h2>
+<p class="text-on-surface-variant text-xl mb-12">Experience the hardware in person at our flagship engineering lab.</p>
+<div class="w-full h-96 bg-surface overflow-hidden rounded-lg border border-outline-variant/15 relative">
+<div class="absolute inset-0 grayscale contrast-125 opacity-40">
+<img class="w-full h-full object-cover" data-alt="Abstract minimalist topographic map of a city with sleek dark lines and high-tech UI overlay" data-location="Kurunegala" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCcaYJ-ne3BHK7bmwewsS2ekmksk6d7sSzK_QYj2OwBKeijbU5Fz93Aei26fphzANFjMrRCYFVEOksiEfyCYhg18m8ouBglRRxNPtqafw85hQ1G3QxVa7-2sJWirjUnDwwG40g4mgYRsibUoVr7gwXRq8xf6ip6tbKlIPbnG9Pa9tc_8ZYm9jPrtG7bq_2k7MVUZkCgNDZgYCugqnpczvX6djHKWJ8F8cdqOnjHxZbCggcByWL11lY7iWrFhtLFPH6ds14tDwMnmWMb"/>
+</div>
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="bg-surface/80 backdrop-blur-md p-8 border border-primary/20 glow-pulse">
+<h4 class="font-headline font-bold text-xl mb-2 text-primary">NEX HQ</h4>
+<p class="text-sm">No. 42 Negombo Rd, Kurunegala</p>
+<p class="text-sm">Sri Lanka</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#151b2d] w-full pt-16 pb-8 border-t border-outline-variant/5">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 px-12 max-w-screen-2xl mx-auto">
+<div class="flex flex-col gap-4">
+<div class="font-headline font-black text-[#adc6ff] text-2xl">NEX.</div>
+<p class="font-body text-sm text-[#c2c6d6] leading-relaxed">
+          The next evolution of computation starts in Sri Lanka. Performance is not a luxury; it's the standard.
+        </p>
+</div>
+<div>
+<h4 class="font-['Inter'] text-sm uppercase tracking-widest text-[#adc6ff] font-bold mb-6">Contact</h4>
+<ul class="space-y-3 font-['Inter'] text-sm uppercase tracking-widest text-[#c2c6d6]">
+<li class="hover:text-[#adc6ff] transition-colors cursor-pointer">No. 42 Negombo Rd, Kurunegala</li>
+<li class="hover:text-[#adc6ff] transition-colors cursor-pointer">+94 37 222 4567</li>
+<li class="hover:text-[#adc6ff] transition-colors cursor-pointer">info@nex.com</li>
+</ul>
+</div>
+<div>
+<h4 class="font-['Inter'] text-sm uppercase tracking-widest text-[#adc6ff] font-bold mb-6">Legal</h4>
+<ul class="space-y-3 font-['Inter'] text-sm uppercase tracking-widest text-[#c2c6d6]">
+<li class="hover:text-[#adc6ff] transition-colors cursor-pointer">Terms of Service</li>
+<li class="hover:text-[#adc6ff] transition-colors cursor-pointer">Privacy Policy</li>
+<li class="hover:text-[#adc6ff] transition-colors cursor-pointer">Support Terminal</li>
+</ul>
+</div>
+<div>
+<h4 class="font-['Inter'] text-sm uppercase tracking-widest text-[#adc6ff] font-bold mb-6">Newsletter</h4>
+<div class="relative">
+<input class="w-full bg-[#0c1324] border-b border-outline-variant/30 py-3 px-0 focus:border-primary focus:ring-0 text-sm font-headline tracking-tighter outline-none transition-all" placeholder="ENTER TERMINAL EMAIL" type="email"/>
+<button class="absolute right-0 top-1/2 -translate-y-1/2 material-symbols-outlined text-primary">arrow_forward</button>
+</div>
+</div>
+</div>
+<div class="mt-20 px-12 max-w-screen-2xl mx-auto text-center md:text-left">
+<p class="font-['Inter'] text-[10px] uppercase tracking-[0.3em] text-[#c2c6d6]/40">
+        © 2024 NEX COMPUTERS. ENGINEERED IN KURUNEGALA, SRI LANKA. ALL SYSTEMS OPERATIONAL.
+      </p>
+</div>
+</footer>
+</body></html>

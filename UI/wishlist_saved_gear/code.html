@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>NEX | My Terminal Wishlist</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-high": "#23293c",
+                        "surface-container-lowest": "#070d1f",
+                        "on-primary": "#002e6a",
+                        "primary-fixed-dim": "#adc6ff",
+                        "on-surface": "#dce1fb",
+                        "primary-fixed": "#d8e2ff",
+                        "on-primary-fixed": "#001a42",
+                        "tertiary-container": "#ff5545",
+                        "surface-variant": "#2e3447",
+                        "on-error-container": "#ffdad6",
+                        "surface": "#0c1324",
+                        "outline": "#8c909f",
+                        "surface-container-low": "#151b2d",
+                        "surface-container-highest": "#2e3447",
+                        "on-secondary-fixed": "#0a1a3c",
+                        "error": "#ffb4ab",
+                        "tertiary": "#ffb4a9",
+                        "primary-container": "#4d8eff",
+                        "on-tertiary-fixed": "#410001",
+                        "surface-bright": "#33394c",
+                        "on-tertiary-container": "#5c0002",
+                        "on-secondary-container": "#a6b4de",
+                        "on-secondary-fixed-variant": "#38466a",
+                        "inverse-on-surface": "#2a3043",
+                        "secondary": "#b7c6f1",
+                        "inverse-surface": "#dce1fb",
+                        "on-error": "#690005",
+                        "on-secondary": "#212f52",
+                        "on-background": "#dce1fb",
+                        "primary": "#adc6ff",
+                        "outline-variant": "#424754",
+                        "on-tertiary-fixed-variant": "#930005",
+                        "on-surface-variant": "#c2c6d6",
+                        "secondary-fixed-dim": "#b7c6f1",
+                        "on-tertiary": "#690002",
+                        "surface-dim": "#0c1324",
+                        "surface-container": "#191f31",
+                        "secondary-fixed": "#dae2ff",
+                        "background": "#0c1324",
+                        "inverse-primary": "#005ac2",
+                        "secondary-container": "#38466a",
+                        "surface-tint": "#adc6ff",
+                        "error-container": "#93000a",
+                        "tertiary-fixed-dim": "#ffb4a9",
+                        "tertiary-fixed": "#ffdad5",
+                        "on-primary-container": "#00285d",
+                        "on-primary-fixed-variant": "#004395"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Space Grotesk"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            }
+        }
+    </script>
+<style>
+        .glass-nav {
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+        .kinetic-glow {
+            box-shadow: 0 0 15px 2px rgba(173, 198, 255, 0.1);
+        }
+        .btn-glow:hover {
+            box-shadow: 0 0 15px 2px rgba(173, 198, 255, 0.3);
+        }
+        .card-ghost-border {
+            border: 1px solid rgba(66, 71, 84, 0.15);
+        }
+        .card-ghost-border:hover {
+            border: 1px solid rgba(66, 71, 84, 1);
+        }
+        .text-glow {
+            text-shadow: 0 0 8px rgba(173, 198, 255, 0.5);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary/30">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-[#0c1324]/60 backdrop-blur-xl shadow-[0_0_15px_2px_rgba(173,198,255,0.1)]">
+<div class="flex justify-between items-center w-full px-8 h-20 max-w-screen-2xl mx-auto font-['Space_Grotesk'] tracking-tight">
+<div class="text-2xl font-bold tracking-tighter text-[#adc6ff]">NEX</div>
+<div class="hidden md:flex items-center space-x-8">
+<a class="text-[#c2c6d6] hover:text-[#adc6ff] transition-colors" href="#">Processors</a>
+<a class="text-[#c2c6d6] hover:text-[#adc6ff] transition-colors" href="#">Graphics</a>
+<a class="text-[#c2c6d6] hover:text-[#adc6ff] transition-colors" href="#">Storage</a>
+<a class="text-[#c2c6d6] hover:text-[#adc6ff] transition-colors" href="#">Cooling</a>
+<a class="text-[#c2c6d6] hover:text-[#adc6ff] transition-colors" href="#">Peripherals</a>
+<a class="text-[#c2c6d6] hover:text-[#adc6ff] transition-colors" href="#">Workstations</a>
+</div>
+<div class="flex items-center space-x-6">
+<button class="material-symbols-outlined text-[#adc6ff] scale-95 active:scale-90 transition-transform">search</button>
+<button class="material-symbols-outlined text-[#adc6ff] scale-95 active:scale-90 transition-transform">shopping_cart</button>
+<button class="material-symbols-outlined text-[#adc6ff] scale-95 active:scale-90 transition-transform">person</button>
+</div>
+</div>
+</nav>
+<main class="pt-32 pb-24 px-8 max-w-screen-2xl mx-auto">
+<!-- Hero Section Asymmetry -->
+<header class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-8">
+<div class="max-w-2xl">
+<div class="flex items-center gap-3 mb-4">
+<div class="w-2 h-2 bg-primary rounded-full shadow-[0_0_8px_#adc6ff]"></div>
+<span class="font-headline text-xs tracking-[0.2em] uppercase text-primary">Terminal Sync: Active</span>
+</div>
+<h1 class="font-headline text-6xl md:text-8xl font-bold tracking-tighter text-on-surface mb-6 leading-none">
+                    WISHLIST<span class="text-primary text-glow">.SYS</span>
+</h1>
+<p class="text-on-surface-variant text-lg max-w-md border-l-2 border-primary-container pl-6 py-2">
+                    High-performance hardware staged for procurement. Review specifications and proceed to acquisition.
+                </p>
+</div>
+<div class="flex flex-wrap gap-4">
+<button class="group flex items-center gap-2 border border-outline-variant/30 px-6 py-3 rounded-none hover:bg-surface-variant transition-all duration-300">
+<span class="material-symbols-outlined text-sm">share</span>
+<span class="font-label text-xs tracking-widest uppercase">Export Configuration</span>
+</button>
+<button class="bg-gradient-to-r from-primary to-primary-container text-on-primary font-bold px-8 py-3 rounded-none btn-glow flex items-center gap-3 transition-all transform active:scale-95">
+<span class="material-symbols-outlined">shopping_cart_checkout</span>
+<span class="font-label text-sm uppercase tracking-wider">Acquire All Assets</span>
+</button>
+</div>
+</header>
+<!-- Bento Grid for Wishlist Items -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+<!-- Item 1: High-end Laptop -->
+<div class="md:col-span-8 bg-surface-container-low card-ghost-border group overflow-hidden transition-all duration-500 hover:scale-[1.01]">
+<div class="flex flex-col md:flex-row h-full">
+<div class="md:w-1/2 relative overflow-hidden bg-surface-container-highest">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 opacity-80" data-alt="Ultra-thin magnesium gaming laptop with glowing blue keyboard on a dark metallic surface with technical digital overlays" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBTSf5H_kNQNqOz6dCTwdXZlOj97D1X8KRtOkzpJvd0HnYm2OUpFQHNaCMFu2KWEquUAwyU5WXZcdJRl7Re-rrSwMar3ga1smPZcJy6GLKTccYpIgegfqJmd8DIT9XS6LIVP1xl22BgBYzVCva-fyHU7eGcOepOwuSg5uaB-BssxhWQEC_tOopaXk2NevCSVl8e17LnWkjbOn7eeZrr62ZRxFzaD_n2WB_iRspjSlteBh5FGGUweH7MunB_xbyX_vJ-pJN3_n8dnLrq"/>
+<div class="absolute top-4 left-4 bg-primary/90 text-on-primary text-[10px] font-black px-3 py-1 uppercase tracking-tighter">In Stock</div>
+</div>
+<div class="md:w-1/2 p-8 flex flex-col justify-between">
+<div>
+<div class="flex justify-between items-start mb-4">
+<span class="font-headline text-[10px] tracking-[0.3em] text-primary/60 uppercase">Unit_ID: NEX-X9</span>
+<button class="material-symbols-outlined text-outline hover:text-error transition-colors">delete</button>
+</div>
+<h3 class="font-headline text-3xl font-bold mb-4 group-hover:text-primary transition-colors">CARBON X-9 PRO</h3>
+<ul class="space-y-2 text-on-surface-variant text-sm mb-8">
+<li class="flex items-center gap-2"><span class="w-1 h-1 bg-primary"></span> Intel Core i9-14900HX</li>
+<li class="flex items-center gap-2"><span class="w-1 h-1 bg-primary"></span> RTX 4090 Mobile 16GB</li>
+<li class="flex items-center gap-2"><span class="w-1 h-1 bg-primary"></span> 64GB DDR5 5600MHz</li>
+</ul>
+</div>
+<div class="flex items-center justify-between pt-6 border-t border-outline-variant/10">
+<span class="font-headline text-2xl font-bold">$3,499.00</span>
+<button class="material-symbols-outlined bg-surface-container-highest p-3 hover:bg-primary hover:text-on-primary transition-all">add_shopping_cart</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Item 2: Component Card -->
+<div class="md:col-span-4 bg-surface-container-low card-ghost-border group p-8 flex flex-col justify-between transition-all duration-500 hover:scale-[1.01]">
+<div>
+<div class="flex justify-between items-start mb-6">
+<span class="font-headline text-[10px] tracking-[0.3em] text-primary/60 uppercase">Hardware_Node</span>
+<button class="material-symbols-outlined text-outline hover:text-error transition-colors">delete</button>
+</div>
+<div class="relative w-full aspect-square bg-surface-container-highest mb-6 overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:rotate-3 group-hover:scale-110 opacity-70" data-alt="Extreme performance graphics card with triple fans and pulsating neon blue RGB lighting in a dark futuristic studio" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAwUJhFvoxdGrCmnK-bMRBK3bxfxm2ffdNJQsCQ7fMaqd-tsotdghZiO8Eq3KZZMmgVYe0bKGDkMj-P-2BQxyWr6ukuQqRqKA7Dw_HhBIWr7gJ02Vl1nN5MvCUtpVyvleb00d_4ZaJ8D8UhKpJQP8GWFH9VnG6r2ZOR4BRjVLh1kDyZ7Sp4g8hpsTBRtfiwfUuPcAlqOtNr0guGQTjIfMQKA5jnrsDJAQac_ChUQmrPs31voJBM5glNBMhI7Nb0O7dv_khQ50c2Mhnq"/>
+<div class="absolute bottom-0 right-0 bg-success/20 text-success text-[10px] font-bold px-3 py-1 uppercase tracking-widest backdrop-blur-md">Available</div>
+</div>
+<h3 class="font-headline text-xl font-bold mb-2">NEBULA RTX 4080 TI</h3>
+<p class="text-on-surface-variant text-xs mb-4">Precision-engineered thermal management with liquid-phase cooling.</p>
+</div>
+<div class="flex items-center justify-between mt-4">
+<span class="font-headline text-lg font-bold text-primary">$1,199.00</span>
+<button class="text-xs uppercase tracking-widest font-bold border-b border-primary text-primary hover:text-on-surface transition-colors">Add to Terminal</button>
+</div>
+</div>
+<!-- Item 3: Component Card -->
+<div class="md:col-span-4 bg-surface-container-low card-ghost-border group p-8 flex flex-col justify-between transition-all duration-500 hover:scale-[1.01]">
+<div>
+<div class="flex justify-between items-start mb-6">
+<span class="font-headline text-[10px] tracking-[0.3em] text-primary/60 uppercase">Storage_Module</span>
+<button class="material-symbols-outlined text-outline hover:text-error transition-colors">delete</button>
+</div>
+<div class="relative w-full aspect-video bg-surface-container-highest mb-6 overflow-hidden">
+<img class="w-full h-full object-cover opacity-60" data-alt="Close-up of high-speed NVMe M.2 SSD drive with copper heatsink on a circuit board background with cyan lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD3zA-Hk-S7yoDzoC2saRPGyLlmSsJVCwM6Nnq80jghTmHfhl0f1vMAnro3KINkQhesTzdZwIbDsAOOrvOj3810N1uFIs6_zedws5V_afUsc2YIgHgXymeuoh3D93wd-MgEMeAeFyZl7e9e6RI3jJhVMMXSDaN6-DmpGSC9GrbCWG6a4OYFkGkESyBxCHKNRCsZZyTyQMerZrj1rc9IVYnTgTmqkDi5iZK_4laPTp318t7PNNC_phkQYEkm8JBccreM9ASDK--e8SVQ"/>
+</div>
+<h3 class="font-headline text-xl font-bold mb-2">VOID-DRIVE 4TB NVME</h3>
+<p class="text-on-surface-variant text-xs">12,000MB/s Read speed. Zero-latency data architecture.</p>
+</div>
+<div class="flex items-center justify-between mt-4">
+<span class="font-headline text-lg font-bold text-primary">$429.00</span>
+<button class="material-symbols-outlined bg-surface-container-highest p-2 hover:bg-primary hover:text-on-primary transition-all">add_shopping_cart</button>
+</div>
+</div>
+<!-- Item 4: Wide Display -->
+<div class="md:col-span-8 bg-surface-container-low card-ghost-border group overflow-hidden transition-all duration-500 hover:scale-[1.01]">
+<div class="flex flex-col md:flex-row h-full">
+<div class="md:w-3/5 p-8 flex flex-col justify-center">
+<div class="flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined text-tertiary text-sm" style="font-variation-settings: 'FILL' 1;">bolt</span>
+<span class="font-headline text-[10px] tracking-[0.3em] text-tertiary uppercase">Critical Low Stock</span>
+</div>
+<h3 class="font-headline text-3xl font-bold mb-4 group-hover:text-primary transition-colors">TITAN CURVE 49"</h3>
+<p class="text-on-surface-variant text-sm mb-6 max-w-sm">Dual QHD 240Hz Quantum Mini-LED display for absolute immersive control.</p>
+<div class="flex items-center gap-8">
+<div class="flex flex-col">
+<span class="text-[10px] text-outline uppercase tracking-widest">Rate</span>
+<span class="font-headline font-bold">240Hz</span>
+</div>
+<div class="flex flex-col">
+<span class="text-[10px] text-outline uppercase tracking-widest">Ratio</span>
+<span class="font-headline font-bold">32:9</span>
+</div>
+<div class="flex flex-col">
+<span class="text-[10px] text-outline uppercase tracking-widest">Cost</span>
+<span class="font-headline font-bold">$1,899.00</span>
+</div>
+</div>
+<div class="mt-8 flex gap-4">
+<button class="bg-primary text-on-primary px-6 py-2 font-bold text-xs uppercase tracking-widest transition-transform active:scale-95">Procure</button>
+<button class="border border-outline-variant/30 px-6 py-2 font-bold text-xs uppercase tracking-widest hover:border-primary transition-colors">Details</button>
+</div>
+</div>
+<div class="md:w-2/5 relative bg-surface-container-highest">
+<img class="w-full h-full object-cover opacity-80 group-hover:scale-105 transition-transform duration-1000" data-alt="Massive ultra-wide curved monitor displaying a vibrant blue and purple nebula, centered in a dark minimalist gaming setup" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAfdz7d0pA4k1Vri3XF4fbVmisn_S3bgkFdHbbW_aPjQFLHfjjmB5ZBaAR4JCUVHW3imA1T29NPrNjJ98WFeHFfgXJAvrAwZ1vTHKEYdm_RgJkrQw5IQF7azW1whzD1hPJd1G6ZfhlicUvjLzuMv-H4kjBXaOnQvgmkzBSdkiGCKkRxdwALiB_i7OGODe1jNdtjKFP9tQdiN9p5HBiFTG5IMAMdrTgFubBnUWJtfEurYyksX6-TRdcIS1A00yNd9o7vQ5aVbn1JZPGq"/>
+</div>
+</div>
+</div>
+</div>
+<!-- Social Share & Footer CTA -->
+<section class="mt-20 flex flex-col md:flex-row items-center justify-between p-12 bg-surface-container-low card-ghost-border gap-8">
+<div class="text-center md:text-left">
+<h4 class="font-headline text-2xl font-bold mb-2">Broadcast Config</h4>
+<p class="text-on-surface-variant">Sync your curated build with the community.</p>
+</div>
+<div class="flex gap-4">
+<a class="w-12 h-12 flex items-center justify-center bg-surface-container-highest hover:text-primary transition-all duration-300" href="#">
+<svg class="w-5 h-5 fill-current" viewbox="0 0 24 24"><path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"></path></svg>
+</a>
+<a class="w-12 h-12 flex items-center justify-center bg-surface-container-highest hover:text-primary transition-all duration-300" href="#">
+<svg class="w-5 h-5 fill-current" viewbox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 1.366.062 2.633.334 3.608 1.308.975.975 1.247 2.242 1.308 3.608.058 1.266.07 1.646.07 4.85s-.012 3.584-.07 4.85c-.062 1.366-.334 2.633-1.308 3.608-.975.975-2.242 1.247-3.608 1.308-1.266.058-1.646.07-4.85.07s-3.584-.012-4.85-.07c-1.366-.062-2.633-.334-3.608-1.308-.975-.975-1.247-2.242-1.308-3.608-.058-1.266-.07-1.646-.07-4.85s.012-3.584.07-4.85c.062-1.366.334-2.633 1.308-3.608.975-.975 2.242-1.247 3.608-1.308 1.266-.058 1.646-.07 4.85-.07m0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948s.014 3.667.072 4.947c.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072s3.667-.014 4.947-.072c4.358-.2 6.78-2.618 6.98-6.98.058-1.281.072-1.689.072-4.948s-.014-3.667-.072-4.947c-.2-4.358-2.618-6.78-6.98-6.98-1.28-.058-1.688-.072-4.947-.072l0 0zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"></path></svg>
+</a>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#151b2d] w-full pt-16 pb-8">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 px-12 max-w-screen-2xl mx-auto font-['Inter'] text-sm uppercase tracking-widest">
+<div class="flex flex-col gap-6">
+<div class="font-['Space_Grotesk'] font-black text-[#adc6ff] text-2xl">NEX</div>
+<p class="text-[#c2c6d6] leading-relaxed normal-case tracking-normal">
+                    The bleeding edge of computational power. Engineered for those who define the future.
+                </p>
+</div>
+<div class="flex flex-col gap-4">
+<span class="text-[#adc6ff] font-bold">Contact</span>
+<a class="text-[#c2c6d6] hover:text-[#adc6ff] transition-colors duration-300" href="#">No. 42 Negombo Rd, Kurunegala</a>
+<a class="text-[#c2c6d6] hover:text-[#adc6ff] transition-colors duration-300" href="#">+94 37 222 4567</a>
+</div>
+<div class="flex flex-col gap-4">
+<span class="text-[#adc6ff] font-bold">Legal</span>
+<a class="text-[#c2c6d6] hover:text-[#adc6ff] transition-colors duration-300" href="#">Terms of Service</a>
+<a class="text-[#c2c6d6] hover:text-[#adc6ff] transition-colors duration-300" href="#">Privacy Policy</a>
+</div>
+<div class="flex flex-col gap-4">
+<span class="text-[#adc6ff] font-bold">Support</span>
+<a class="text-[#c2c6d6] hover:text-[#adc6ff] transition-colors duration-300" href="#">Support Terminal</a>
+<div class="mt-4 p-4 border border-outline-variant/10 bg-surface/30">
+<span class="text-[10px] text-primary block mb-1">Status: Online</span>
+<span class="text-xs normal-case tracking-normal">All systems operational.</span>
+</div>
+</div>
+</div>
+<div class="mt-16 px-12 max-w-screen-2xl mx-auto border-t border-outline-variant/10 pt-8 text-center md:text-left">
+<p class="text-[#c2c6d6] text-[10px]">© 2024 NEX COMPUTERS. ENGINEERED IN KURUNEGALA, SRI LANKA.</p>
+</div>
+</footer>
+</body></html>

@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>About Us | NEX COMPUTERS</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-high": "#23293c",
+                    "surface-container-lowest": "#070d1f",
+                    "on-primary": "#002e6a",
+                    "primary-fixed-dim": "#adc6ff",
+                    "on-surface": "#dce1fb",
+                    "primary-fixed": "#d8e2ff",
+                    "on-primary-fixed": "#001a42",
+                    "tertiary-container": "#ff5545",
+                    "surface-variant": "#2e3447",
+                    "on-error-container": "#ffdad6",
+                    "surface": "#0c1324",
+                    "outline": "#8c909f",
+                    "surface-container-low": "#151b2d",
+                    "surface-container-highest": "#2e3447",
+                    "on-secondary-fixed": "#0a1a3c",
+                    "error": "#ffb4ab",
+                    "tertiary": "#ffb4a9",
+                    "primary-container": "#4d8eff",
+                    "on-tertiary-fixed": "#410001",
+                    "surface-bright": "#33394c",
+                    "on-tertiary-container": "#5c0002",
+                    "on-secondary-container": "#a6b4de",
+                    "on-secondary-fixed-variant": "#38466a",
+                    "inverse-on-surface": "#2a3043",
+                    "secondary": "#b7c6f1",
+                    "inverse-surface": "#dce1fb",
+                    "on-error": "#690005",
+                    "on-secondary": "#212f52",
+                    "on-background": "#dce1fb",
+                    "primary": "#adc6ff",
+                    "outline-variant": "#424754",
+                    "on-tertiary-fixed-variant": "#930005",
+                    "on-surface-variant": "#c2c6d6",
+                    "secondary-fixed-dim": "#b7c6f1",
+                    "on-tertiary": "#690002",
+                    "surface-dim": "#0c1324",
+                    "surface-container": "#191f31",
+                    "secondary-fixed": "#dae2ff",
+                    "background": "#0c1324",
+                    "inverse-primary": "#005ac2",
+                    "secondary-container": "#38466a",
+                    "surface-tint": "#adc6ff",
+                    "error-container": "#93000a",
+                    "tertiary-fixed-dim": "#ffb4a9",
+                    "tertiary-fixed": "#ffdad5",
+                    "on-primary-container": "#00285d",
+                    "on-primary-fixed-variant": "#004395"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Space Grotesk"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .kinetic-glow {
+            box-shadow: 0 0 15px 2px rgba(173, 198, 255, 0.15);
+        }
+        .tonal-transition {
+            background: linear-gradient(to bottom, #0c1324, #151b2d);
+        }
+        .monolith-mask {
+            clip-path: polygon(0 0, 100% 0, 100% 85%, 0% 100%);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary/30">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-[#0c1324]/60 backdrop-blur-xl shadow-[0_0_15px_2px_rgba(173,198,255,0.1)]">
+<div class="flex justify-between items-center w-full px-8 h-20 max-w-screen-2xl mx-auto font-['Space_Grotesk'] tracking-tight">
+<div class="text-2xl font-bold tracking-tighter text-[#adc6ff]">NEX</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-[#c2c6d6] hover:text-[#adc6ff] transition-colors" href="#">Processors</a>
+<a class="text-[#c2c6d6] hover:text-[#adc6ff] transition-colors" href="#">Graphics</a>
+<a class="text-[#c2c6d6] hover:text-[#adc6ff] transition-colors" href="#">Storage</a>
+<a class="text-[#c2c6d6] hover:text-[#adc6ff] transition-colors" href="#">Cooling</a>
+<a class="text-[#c2c6d6] hover:text-[#adc6ff] transition-colors" href="#">Peripherals</a>
+<a class="text-[#c2c6d6] hover:text-[#adc6ff] transition-colors" href="#">Workstations</a>
+</div>
+<div class="flex items-center gap-6">
+<button class="hover:bg-[#2e3447]/40 p-2 rounded transition-all duration-300 scale-95 active:scale-90">
+<span class="material-symbols-outlined text-[#adc6ff]">shopping_cart</span>
+</button>
+<button class="hover:bg-[#2e3447]/40 p-2 rounded transition-all duration-300 scale-95 active:scale-90">
+<span class="material-symbols-outlined text-[#adc6ff]">person</span>
+</button>
+</div>
+</div>
+</nav>
+<main class="pt-20">
+<!-- Hero Section: The Monolith -->
+<section class="relative h-[921px] flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover opacity-40" data-alt="Futuristic high-tech clean room laboratory with glowing blue server racks and glass panels in a dark atmospheric setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD_-tO23ksbOSyXuX6lUh67ZKFIPdr96tjmv1rzo8IPWC3PzDaGb7rbmqOAYgdfDKp-xh1jxYc3trbbrBmQVMaLLrSwHRlMXj5TawTPno0FC2Vb6H7zFcgCls8rsTf-x6pN6_x7XO4h7g22GS8m42fJvHGiXDSz8b-Up-0Nhbtw0C-WTlL6Qx8Ykh4aTmbmrL2R9LCbpsF-Z2jK2hpqvekmtEAGy3qZyyjFT9NC6RoESBJa1JeJJw8ojC5SiYt2DaQNgoS5Nd3pkixq"/>
+<div class="absolute inset-0 bg-gradient-to-r from-surface via-surface/80 to-transparent"></div>
+</div>
+<div class="relative z-10 max-w-screen-2xl mx-auto px-8 md:px-12 w-full">
+<div class="max-w-3xl">
+<span class="font-headline text-primary text-sm tracking-[0.3em] uppercase mb-4 block">Engineered Integrity</span>
+<h1 class="font-headline text-6xl md:text-8xl font-bold tracking-tighter leading-none mb-8 text-on-surface">
+                        KINETIC<br/><span class="text-primary">MONOLITH</span>
+</h1>
+<p class="text-xl text-on-surface-variant max-w-xl leading-relaxed mb-12">
+                        We don't build computers. We forge the infrastructure of the future. NEX is a hardware synthesis collective dedicated to pushing the absolute boundaries of silicon and thermal dynamics.
+                    </p>
+<div class="flex gap-4">
+<button class="bg-gradient-to-r from-primary to-primary-container text-on-primary font-bold px-8 py-4 rounded-none kinetic-glow uppercase tracking-widest text-xs transition-transform active:scale-95">
+                            Our Philosophy
+                        </button>
+<button class="border border-outline-variant/30 text-on-surface hover:border-primary/50 transition-colors px-8 py-4 rounded-none uppercase tracking-widest text-xs">
+                            Infrastructure
+                        </button>
+</div>
+</div>
+</div>
+<!-- Tech specs side bar decorative -->
+<div class="hidden lg:block absolute right-12 top-1/2 -translate-y-1/2 border-l border-outline-variant/20 pl-8 space-y-12">
+<div>
+<div class="text-primary font-headline text-4xl font-bold">99.9%</div>
+<div class="text-on-surface-variant text-xs uppercase tracking-widest">Uptime Precision</div>
+</div>
+<div>
+<div class="text-primary font-headline text-4xl font-bold">12.4ms</div>
+<div class="text-on-surface-variant text-xs uppercase tracking-widest">Global Latency</div>
+</div>
+<div>
+<div class="text-primary font-headline text-4xl font-bold">500+</div>
+<div class="text-on-surface-variant text-xs uppercase tracking-widest">Enterprise Nodes</div>
+</div>
+</div>
+</section>
+<!-- The Bento Grid: Infrastructure & Excellence -->
+<section class="py-32 px-8 max-w-screen-2xl mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+<!-- Large Feature Card -->
+<div class="md:col-span-8 bg-surface-container-low p-12 relative overflow-hidden group">
+<div class="relative z-10">
+<span class="font-headline text-primary-fixed-dim text-xs uppercase tracking-widest mb-6 block">Research &amp; Development</span>
+<h2 class="font-headline text-4xl font-bold mb-6 max-w-md">Quantum-Grade Thermal Management</h2>
+<p class="text-on-surface-variant leading-relaxed max-w-lg mb-8">
+                            Our proprietary cryogenic loops allow for sustained clock speeds that exceed industry standards by 40%. Every NEX workstation is a masterpiece of thermodynamic engineering.
+                        </p>
+<div class="flex items-center gap-2 text-primary font-bold text-xs uppercase tracking-widest group-hover:gap-4 transition-all cursor-pointer">
+                            Explore Lab Tech <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</div>
+</div>
+<div class="absolute bottom-0 right-0 w-1/2 h-full opacity-20 group-hover:opacity-40 transition-opacity">
+<img class="w-full h-full object-cover" data-alt="Microscopic view of a high-performance computer processor with glowing circuits and intricate gold paths" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBvGytCQyzG65uixwmoF9O_TlqNg70pOd3FjTr7YGL3zuHAfNkmMaX4O_7Imc_YH-S7zJNYSiz0vrUDBdXw8uZTeOTWpySfvN7YN2gIxcD9KEt4AAVhT5P9z63B7J0WRCfZCwSLbH_oxPdO-pmMwD9B_tY07lGYe5whpfQIwH2xrb9jXjvXuWKcW2EQ8HVmmiuwNcDUgUoFxiTB6vutjidB1Etx3QMsBZEAWGa-R3a-rUyn8Kmw8ucF7xT_dv7DiSZy0CbbiIPlgdAo"/>
+</div>
+</div>
+<!-- Vertical Card -->
+<div class="md:col-span-4 bg-surface-container-high p-8 flex flex-col justify-between border-l-4 border-primary/20">
+<div>
+<span class="material-symbols-outlined text-primary text-4xl mb-6" style="font-variation-settings: 'FILL' 1;">security</span>
+<h3 class="font-headline text-2xl font-bold mb-4">Hardened Security</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed">
+                            Silicon-level encryption and biometric authentication are standard. We protect the intellectual capital of the world's leading innovators.
+                        </p>
+</div>
+<div class="pt-8 border-t border-outline-variant/20">
+<div class="flex justify-between text-xs uppercase tracking-widest text-on-surface-variant mb-2">
+<span>Threat Mitigation</span>
+<span class="text-primary">99.9%</span>
+</div>
+<div class="w-full h-1 bg-surface-variant">
+<div class="h-full bg-primary" style="width: 99.9%"></div>
+</div>
+</div>
+</div>
+<!-- Square Info Cards -->
+<div class="md:col-span-4 bg-surface-container-highest p-8 group hover:bg-primary/5 transition-colors">
+<h4 class="font-headline text-primary text-lg mb-4">Global Reach</h4>
+<p class="text-on-surface-variant text-sm mb-6">Supporting mission-critical operations across 42 countries from our hub in Kurunegala.</p>
+<div class="flex items-center gap-4">
+<span class="w-12 h-px bg-outline-variant"></span>
+<span class="text-[10px] uppercase tracking-[0.2em] text-outline">Network Map v4.1</span>
+</div>
+</div>
+<div class="md:col-span-8 bg-surface-container-low p-8 flex flex-col md:flex-row gap-8 items-center">
+<div class="w-full md:w-1/3 aspect-video md:aspect-square">
+<img class="w-full h-full object-cover grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all duration-500" data-alt="Close-up of robotic precision assembly line for high-end electronics with soft blue ambient light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBvmCi5N_4k3tsyuaWR0jZW_vlDfmiwjQqaxeD9MeaG7pZcKhGH8VDYFWLEEhw5uQLmKxu5j8bCo5Su277uxooK8bnR86bsx8spNJUP13_AoOZPyh7LL3y9cUVQfmzcW71t5TDWGXBgAFe6hTJ3ESIHUDK_ytQp5EIy7KDQ2xMB9y9R0ncomInFwH2tYRxlKDSehi2pPRLQ4A_Ig0weXPOx90XryW3VkkFBNvw17x79tQnNdeFVn_rPcypuXkUUO9VtochfxnIfjTxZ"/>
+</div>
+<div class="flex-1">
+<h4 class="font-headline text-2xl font-bold mb-4">Robotic Precision</h4>
+<p class="text-on-surface-variant text-sm leading-relaxed">
+                            Zero-tolerance manufacturing ensures that every component meets the NEX standard. Humans design the vision; machines execute the perfection.
+                        </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Philosophy Section: The Monolith Approach -->
+<section class="py-32 bg-surface-container-low relative">
+<div class="max-w-screen-2xl mx-auto px-8">
+<div class="flex flex-col lg:flex-row items-center gap-20">
+<div class="lg:w-1/2">
+<div class="relative">
+<div class="absolute -top-10 -left-10 w-40 h-40 bg-primary/10 blur-[100px]"></div>
+<h2 class="font-headline text-5xl font-bold mb-8 leading-tight">THE CORE<br/>MANIFESTO</h2>
+<div class="space-y-12">
+<div class="flex gap-6">
+<div class="text-primary font-headline text-2xl">01</div>
+<div>
+<h5 class="text-on-surface font-bold mb-2 uppercase tracking-widest text-sm">Hardware is Truth</h5>
+<p class="text-on-surface-variant text-sm">Software is fluid, but the foundation must be immutable. We build the anchors of the digital world.</p>
+</div>
+</div>
+<div class="flex gap-6">
+<div class="text-primary font-headline text-2xl">02</div>
+<div>
+<h5 class="text-on-surface font-bold mb-2 uppercase tracking-widest text-sm">Zero Compromise</h5>
+<p class="text-on-surface-variant text-sm">We reject the planned obsolescence of the mass market. A NEX machine is a lifetime investment.</p>
+</div>
+</div>
+<div class="flex gap-6">
+<div class="text-primary font-headline text-2xl">03</div>
+<div>
+<h5 class="text-on-surface font-bold mb-2 uppercase tracking-widest text-sm">The Human Edge</h5>
+<p class="text-on-surface-variant text-sm">Technology should disappear into the workflow, leaving only the user's creative genius.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="lg:w-1/2 relative">
+<div class="aspect-[4/5] bg-surface-container-highest relative overflow-hidden monolith-mask">
+<img class="w-full h-full object-cover" data-alt="Monolithic dark glass server tower standing in a dark studio with sharp blue rim lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDC-VS76WGCl1MVFafQwQFm-Xtrn820rNfDUCRzG13bBXa5-bqU9Me4UN7ciIOt9o3-3s0tH30DUbQJfGN30GgyFeMVjF_fYZY_QCNujw3TKhaNNb-FnIGBLWIQr78JsJQOQztgWOBvzTgOj_4VYdR3ppINhqytcs6A5NhJxjHT4qPdsWhUG_E7bUSAy3ipDO-G0NPJAwu-LRdY6IjIq_QvCqh-C0F1qKGa0F1euPKFQsZ4SY2IqqYiVDDIBRY60oUM95KxKyS3v0uY"/>
+<div class="absolute inset-0 bg-primary/10 mix-blend-overlay"></div>
+</div>
+<div class="absolute -bottom-8 -right-8 bg-surface-bright p-8 border-l-4 border-primary kinetic-glow">
+<p class="font-headline italic text-on-surface text-lg">"Excellence is not an act, but a habit of engineering."</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Global Footprint Stats -->
+<section class="py-24 px-8 bg-surface">
+<div class="max-w-screen-2xl mx-auto border-y border-outline-variant/10 py-16 grid grid-cols-2 md:grid-cols-4 gap-12 text-center">
+<div>
+<div class="font-headline text-5xl font-bold text-primary mb-2">12k+</div>
+<div class="text-on-surface-variant text-[10px] uppercase tracking-[0.3em]">Workstations Deployed</div>
+</div>
+<div>
+<div class="font-headline text-5xl font-bold text-primary mb-2">0.04%</div>
+<div class="text-on-surface-variant text-[10px] uppercase tracking-[0.3em]">Hardware Failure Rate</div>
+</div>
+<div>
+<div class="font-headline text-5xl font-bold text-primary mb-2">24/7</div>
+<div class="text-on-surface-variant text-[10px] uppercase tracking-[0.3em]">Terminal Support</div>
+</div>
+<div>
+<div class="font-headline text-5xl font-bold text-primary mb-2">42</div>
+<div class="text-on-surface-variant text-[10px] uppercase tracking-[0.3em]">Global Support Nodes</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#151b2d] w-full pt-16 pb-8 border-t border-primary/5">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 px-12 max-w-screen-2xl mx-auto font-['Inter'] text-sm uppercase tracking-widest">
+<div class="col-span-1">
+<div class="font-['Space_Grotesk'] font-black text-[#adc6ff] text-2xl mb-8">NEX</div>
+<p class="text-[#c2c6d6] leading-relaxed normal-case tracking-normal">
+                    Advanced computing architectures for the next era of industrial innovation.
+                </p>
+</div>
+<div>
+<h6 class="text-[#adc6ff] font-bold mb-6">Contact</h6>
+<ul class="space-y-4 text-[#c2c6d6]">
+<li class="hover:text-[#adc6ff] transition-colors duration-300">No. 42 Negombo Rd, Kurunegala</li>
+<li class="hover:text-[#adc6ff] transition-colors duration-300">+94 37 222 4567</li>
+</ul>
+</div>
+<div>
+<h6 class="text-[#adc6ff] font-bold mb-6">Legal</h6>
+<ul class="space-y-4 text-[#c2c6d6]">
+<li><a class="hover:text-[#adc6ff] transition-colors duration-300" href="#">Terms of Service</a></li>
+<li><a class="hover:text-[#adc6ff] transition-colors duration-300" href="#">Privacy Policy</a></li>
+</ul>
+</div>
+<div>
+<h6 class="text-[#adc6ff] font-bold mb-6">Support</h6>
+<ul class="space-y-4 text-[#c2c6d6]">
+<li><a class="hover:text-[#adc6ff] transition-colors duration-300" href="#">Support Terminal</a></li>
+<li class="flex gap-4 pt-4">
+<span class="material-symbols-outlined text-xl opacity-80 hover:opacity-100 cursor-pointer">terminal</span>
+<span class="material-symbols-outlined text-xl opacity-80 hover:opacity-100 cursor-pointer">hub</span>
+<span class="material-symbols-outlined text-xl opacity-80 hover:opacity-100 cursor-pointer">memory</span>
+</li>
+</ul>
+</div>
+</div>
+<div class="mt-20 px-12 max-w-screen-2xl mx-auto border-t border-outline-variant/10 pt-8">
+<div class="flex flex-col md:flex-row justify-between items-center gap-4 text-[10px] text-outline">
+<div>© 2024 NEX COMPUTERS. ENGINEERED IN KURUNEGALA, SRI LANKA.</div>
+<div class="flex gap-8">
+<span>SYSTEM STATUS: OPTIMAL</span>
+<span>ENCRYPTION: AES-256</span>
+</div>
+</div>
+</div>
+</footer>
+</body></html>
