@@ -138,14 +138,20 @@
     background: radial-gradient(ellipse at center, rgba(77, 142, 255, 0.08) 0%, transparent 70%);
   }
 
-  /* No scrollbar */
-  .no-scrollbar::-webkit-scrollbar { display: none; }
-  .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
-
-  /* Breadcrumb */
-  .breadcrumb-link {
-    @apply text-on-surface-variant hover:text-primary transition-colors duration-200 uppercase tracking-widest text-xs font-label;
+  /* Glow hover improved */
+  .glow-hover {
+    transition: all 0.3s ease;
   }
+  .glow-hover:hover {
+    box-shadow: 0 0 20px 2px rgba(173, 198, 255, 0.25);
+    border-color: rgba(173, 198, 255, 0.2) !important;
+  }
+
+  /* Custom scrollbar utility */
+  .custom-scrollbar::-webkit-scrollbar { width: 4px; }
+  .custom-scrollbar::-webkit-scrollbar-track { background: #0c1324; }
+  .custom-scrollbar::-webkit-scrollbar-thumb { background: #424754; border-radius: 10px; }
+  .custom-scrollbar::-webkit-scrollbar-thumb:hover { background: #adc6ff; }
 }
 
 /* ─── Utilities ─── */
